@@ -12,12 +12,7 @@ A daily vocabulary website for IBA MBA admission prep. It has 829 words from *Wo
 ## Files
 | File | What it is |
 | --- | --- |
-| `index.html` | The whole website (HTML, CSS and JS in one file) |
-| `words.json` | Word data the site loads: `[group, word, pronunciation, english, bangla, example, synonyms, antonym]` |
-| `stories.json` | One story per group; `[[word]]` marks the bold words |
-| `mnemonics.json` | A memory trick for every word (sound-alikes, roots, Bangla/English) |
-| `images.json` | One photo or emoji per word, with the photographer and source link |
-| `images/` | Word photos (480×320 WebP) from [Pixabay](https://pixabay.com), free under the Pixabay Content License |
+| `index.html` | The whole website: HTML, CSS, JS, and the words, stories and memory tricks embedded as JSON |
 
 ## Settings
 At the top of the script in `index.html`:
@@ -25,7 +20,7 @@ At the top of the script in `index.html`:
 - `OPEN_PREV`: how many past days stay open
 
 ## Run locally
-The site loads JSON files, so serve the folder rather than opening the file directly:
+Everything is in `index.html`, so you can open it directly in a browser, or serve the folder:
 ```
 python3 -m http.server 8000
 ```
