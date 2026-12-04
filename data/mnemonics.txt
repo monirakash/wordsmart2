@@ -1,0 +1,829 @@
+abase|a-BASE → কাউকে একদম base-এ (মাটিতে) নামিয়ে দেওয়া = অপমান করা।
+amid|a-MID → MIDdle-এ। Amid the chaos = গোলমালের মাঝখানে।
+assail|as-SAIL → জাহাজের sail তুলে শত্রুর দিকে ছুটে গিয়ে আক্রমণ!
+bluster|BLUSTER ≈ BLAST + ER → ঝড়ের মতো গর্জন করে ফাঁকা হুমকি দেওয়া।
+channel|TV channel যেমন সিগন্যালকে নির্দিষ্ট পথে পাঠায় → channel your energy = শক্তিকে এক দিকে চালানো।
+confluence|con (একসাথে) + flu (প্রবাহ, fluid) → দুই নদী একসাথে মিশে যাওয়া; যেমন পদ্মা-যমুনার সঙ্গম।
+curb|রাস্তার curb (ফুটপাতের কিনারা) গাড়িকে থামায় → curb = লাগাম টানা, নিয়ন্ত্রণ করা।
+dilemma|di = দুই → দুই lemma (পথ)-র মাঝে আটকে যাওয়া: "এদিকে গেলেও বিপদ, ওদিকে গেলেও!"
+ebb|ভাটা: জোয়ার-ভাটার "ভাটা" = ebb। Ebb and flow = ভাটা আর জোয়ার।
+eulogy|eu (ভালো) + logy (কথা) → মৃত মানুষের সম্পর্কে ভালো ভালো কথা = শোকসভার প্রশংসা-বক্তৃতা।
+forswear|for (দূরে) + swear (শপথ) → শপথ করে কোনো কিছু ছেড়ে দেওয়া: "আর জীবনে সিগারেট না!"
+impenetrable|im (না) + penetrate (ভেদ করা) → যা ভেদ করা যায় না, দুর্ভেদ্য দেয়াল।
+interlude|inter (মাঝে) + lude (খেলা, ludo!) → দুই অংশের মাঝে একটু বিরতি, যেমন নাটকের intermission।
+melee|মে-লে → "মেলায়" ভিড়ে হঠাৎ মারামারি লেগে গেল = melee, এলোমেলো হাতাহাতি।
+override|over + ride → কারও সিদ্ধান্তের উপর দিয়ে চড়ে যাওয়া = বাতিল করে নিজেরটা চাপানো।
+predispose|pre (আগে) + dispose (ঝোঁক তৈরি) → আগেই কোনো দিকে ঝুঁকিয়ে রাখা; বংশগতি রোগের দিকে predispose করে।
+quotidian|quoti ≈ quota of the day → প্রতিদিনের, রোজকার, সাধারণ ব্যাপার।
+rout|ROUT ≈ ROUTe → শত্রুকে এমন হারানো যে তারা পালানোর route খোঁজে!
+stout|S-TOUT → "মোটা-সোটা tout": মোটাসোটা, শক্তপোক্ত গড়নের মানুষ।
+trenchant|trench (পরিখা) কাটার মতো ধারালো → trenchant remark = তীক্ষ্ণ, ধারালো মন্তব্য।
+abet|a-BET → চোরকে বাজি (bet) ধরে উৎসাহ দেওয়া = অপরাধে মদত দেওয়া।
+anathema|"আনা থেমা" → ওকে আনা থামাও! সবাই যাকে ঘৃণা করে = anathema।
+assert|ass-ERT → "আমি SURE!" জোর দিয়ে দাবি করা।
+bombast|BOMB + blast → বোমার মতো গালভরা কিন্তু ফাঁপা কথা।
+chaste|chaste ≈ "chaste = chased away sin" → পাপ তাড়ানো, পবিত্র, নিষ্কলুষ।
+confound|con + found → যা found করার কথা, তা খুঁজে না পেয়ে হতবুদ্ধি!
+curmudgeon|cur (খেঁকি কুকুর) + mudgeon → খিটখিটে বুড়ো, কুকুরের মতো ঘেউ ঘেউ করে।
+diminution|diminish → কমে যাওয়া; diminution = হ্রাস।
+ecclesiastical|ecclesia = গির্জা (গ্রিক) → গির্জা বা যাজক-সংক্রান্ত।
+evince|e (বের) + vince (convince) → convince করার মতো স্পষ্টভাবে প্রকাশ করা।
+forte|forte = শক্তি (ইতালীয়, piano-forte) → কারো বিশেষ দক্ষতার জায়গা।
+imperative|imperial (রাজকীয়) আদেশ → যা না করলেই নয়, অত্যাবশ্যক।
+interminable|in (না) + terminate (শেষ) → যার শেষ নেই: অফিসের অন্তহীন মিটিং।
+meticulous|meti ≈ মাপা → সব কিছু মেপে মেপে, খুঁটিনাটিতে যত্নশীল।
+overture|over-TURE → opening; অপেরার শুরুর বাজনা বা আলোচনার প্রথম প্রস্তাব।
+predominant|pre + dominant → সবার আগে dominant = প্রধান, প্রভাবশালী।
+rampant|RAM-PANT → ভেড়া (ram) হাঁপাতে হাঁপাতে সব জায়গায় ছুটছে = লাগামহীনভাবে ছড়িয়ে পড়া।
+rue|রু → "রুদন": অনুশোচনায় কাঁদা। You'll rue the day!
+stratagem|strategy-র ভাই → শত্রুকে ধোঁকা দেওয়ার কৌশল।
+triumvirate|tri (তিন) + vir (পুরুষ) → তিনজনের শাসক জোট।
+abeyance|a-BAY-ance → জাহাজ bay-তে নোঙর করে অপেক্ষায়: স্থগিত অবস্থা।
+ancillary|ancilla = দাসী (ল্যাটিন) → সহকারী, অধীন, সহায়ক।
+assess|assess ≈ "a-SESS-ion" → পরীক্ষার session-এ মূল্যায়ন।
+bon vivant|bon (ভালো) + vivant (জীবন্ত) → খেয়েদেয়ে আরামে জীবন উপভোগ করা মানুষ।
+cherub|চেরু → "চেরি গালের বাচ্চা": দেবশিশুর মতো গোলগাল শিশু।
+congeal|con + geal (gel/jelly) → জমে জেলির মতো শক্ত হয়ে যাওয়া।
+cursory|cursor-এর মতো দ্রুত সরে যাওয়া → ভাসাভাসা, তাড়াহুড়ো করে দেখা।
+dire|DIRE ≈ DIE → যাতে মরণ হতে পারে, ভয়াবহ।
+eclipse|সূর্যগ্রহণ (solar eclipse) → কারও আলো ঢেকে দেওয়া, ছাপিয়ে যাওয়া।
+evoke|e (বের) + voke (voice, ডাক) → স্মৃতি বা অনুভূতি ডেকে আনা।
+forthright|forth (সামনে) + right → সোজাসুজি, স্পষ্টবাদী।
+impetuous|impetus (বেগ) → ঝোঁকের মাথায়, হঠকারী।
+intermittent|inter (মাঝে মাঝে) + mit (পাঠানো) → থেমে থেমে, মাঝে মাঝে; intermittent load-shedding!
+millennium|mille (হাজার) + annum (বছর) → এক হাজার বছর।
+oxymoron|oxy (ধারালো) + moron (বোকা) → শব্দটা নিজেই বিরোধী জোড়া, যেমন "ঠান্ডা আগুন"।
+pregnant|"গর্ভবতী" যেমন ভেতরে কিছু ধারণ করে → pregnant pause = অর্থপূর্ণ নীরবতা।
+rapture|rapt (মগ্ন) → আনন্দে আত্মহারা, পরমানন্দ।
+sally|সালি (শালী) হঠাৎ দৌড়ে এসে মজা করে আক্রমণ! = হঠাৎ আক্রমণ।
+stupendous|stupid হয়ে যাবে দেখে, এতটাই বিস্ময়কর → বিরাট, চমকপ্রদ।
+tryst|TRY + ST → লুকিয়ে দেখা করার try: প্রেমিক-প্রেমিকার গোপন সাক্ষাৎ।
+abjure|ab (দূরে) + jure (শপথ, jury) → শপথ করে বিশ্বাস ত্যাগ করা।
+angst|anger + stress → উদ্বেগ, মানসিক অস্থিরতা।
+astringent|a-STRING → দড়ি দিয়ে টেনে কষে বাঁধার মতো কড়া, কষাটে।
+bona fide|bona (ভালো) + fide (বিশ্বাস) → আসল, খাঁটি, সৎ।
+chortle|chuckle + snort → খুশিতে খিকখিক করে হাসা।
+conjugal|con + jugal (জোয়াল/jug) → দুজনকে একই জোয়ালে বাঁধা = বৈবাহিক।
+debase|de (নিচে) + base → মান নিচে নামানো; সোনায় খাদ মেশানো।
+dirge|DIRGE ≈ "দীর্ঘ" → দীর্ঘ বিষণ্ণ সুর: শোকসংগীত।
+edict|e + dict (বলা) → রাজা যা বলে দেন = রাজাদেশ, ফরমান।
+excise|ex (বাইরে) + cise (কাটা, scissors) → কেটে বাদ দেওয়া।
+foster|foster mother = পালক মা → লালন করা, উৎসাহ দেওয়া।
+implication|imply → ইঙ্গিত, ভেতরের অর্থ।
+intersperse|inter (মাঝে) + sperse (ছড়ানো, disperse) → মাঝে মাঝে ছড়িয়ে দেওয়া।
+mode|mode = মুড/ধরন → কাজ করার পদ্ধতি; Flight mode!
+palatable|palate = তালু → তালুতে ভালো লাগে = সুস্বাদু, গ্রহণযোগ্য।
+prelude|pre (আগে) + lude (খেলা) → মূল খেলার আগের অংশ, ভূমিকা।
+rarefied|rare → বিরল, পাতলা (উঁচু পাহাড়ের হাওয়া); অল্প কিছু মানুষের জগৎ।
+salutation|salute → অভিবাদন, সম্ভাষণ।
+stupor|stupid-এর মতো ঝিম মেরে থাকা → হতচেতন অবস্থা।
+tumult|TUMULT ≈ "তুমুল" → তুমুল হট্টগোল!
+abomination|a-BOMB-ination → বোমার মতো জঘন্য, ঘৃণ্য জিনিস।
+annex|an + NEXT → পাশের next বিল্ডিং যুক্ত করা = সংযুক্ত করা।
+asylum|"আশ্রয়": political asylum → আশ্রয়স্থল; পাগলাগারদ।
+boon|BOON ≈ "বোনাস" → আশীর্বাদ, বর।
+churl|CHURL ≈ "চোর-ল" → চোরের মতো অভদ্র লোক।
+connive|con (সঙ্গে) + nive (চোখ বন্ধ) → চোখ বন্ধ করে অন্যায়ে সায় দেওয়া, ষড়যন্ত্র করা।
+debunk|de + BUNK (bunkum = ফালতু কথা) → ফালতু দাবির মুখোশ খুলে দেওয়া।
+disaffect|dis (না) + affect (ভালোবাসা) → ভালোবাসা নষ্ট করে বিমুখ করা।
+edifice|edifice ≈ office → বিশাল অফিস-ভবন, অট্টালিকা।
+exempt|ex (বাইরে) → নিয়মের বাইরে রাখা = অব্যাহতি; tax-exempt।
+fragmentary|fragment = টুকরো → টুকরো টুকরো, অসম্পূর্ণ।
+importune|im + portune (port-এ এসে বারবার) → নাছোড়ভাবে বারবার অনুরোধ করা।
+intervene|inter (মাঝে) + vene (আসা) → মাঝখানে এসে পড়া, হস্তক্ষেপ করা।
+modulate|mode বদলানো → কণ্ঠস্বরের ওঠানামা নিয়ন্ত্রণ করা।
+pallor|PALE + or → ফ্যাকাশে ভাব।
+premeditated|pre (আগে) + meditate (ভাবা) → আগে থেকে ভেবে পরিকল্পিত।
+ratify|RATIFY ≈ "rat-ify": সংসদে ভোট দিয়ে অনুমোদন করা।
+sanction|SANCTION দুই অর্থ: অনুমোদন (approval) এবং নিষেধাজ্ঞা (penalty) — মনে রাখো!
+subside|sub (নিচে) + side → পানি নিচে বসে যাওয়া, কমে যাওয়া।
+turbid|turbulent → ঘোলা, কাদাপানি।
+aboriginal|ab (থেকে) + origin → একদম শুরু থেকে আছে = আদিবাসী।
+antedate|ante (আগে) + date → আগের তারিখের, পূর্ববর্তী।
+at the lower limit of quality|নিম্নতম মানের → তুচ্ছ, নগণ্য।
+boor|BOOR ≈ BOAR (শূকর) → শূকরের মতো অভদ্র লোক।
+chutzpah|চুটপা → চুটিয়ে পা ফেলা দুঃসাহস, বেহায়াপনা।
+conservatory|conserve (রক্ষা) → গাছ রক্ষার কাচঘর; সংগীত বিদ্যালয়ও।
+decree|de + cree (create law) → সরকারি আদেশ, ডিক্রি।
+disarray|dis (না) + array (সাজানো) → এলোমেলো, বিশৃঙ্খল।
+effectual|effect আনে → কার্যকর।
+exhume|ex (বাইরে) + hume (humus, মাটি) → কবর থেকে মাটি খুঁড়ে তোলা।
+fruitful|ফলভরা → ফলপ্রসূ।
+impoverish|im + poverty → দরিদ্র করে ফেলা।
+intimate|intimate = ইঙ্গিত দেওয়া (verb) → "I intimate" = আমি আকারে-ইঙ্গিতে বলি।
+momentum|moment-এ moment-এ বাড়ে → গতিবেগ।
+pandemic|pan (সব) + demos (মানুষ) → সব মানুষের মধ্যে ছড়ানো, যেমন COVID।
+preponderance|pre + ponder (ওজন) → ওজনে-সংখ্যায় বেশি, প্রাধান্য।
+ratiocination|ratio (যুক্তি) → যুক্তি দিয়ে বিচার, rational thinking।
+sarcasm|sarc (মাংস) → মাংস ছেঁড়ার মতো খোঁচা দেওয়া কথা, ব্যঙ্গ।
+subsidiary|sub (নিচে) → মূল কোম্পানির নিচের শাখা, সহায়ক।
+turmoil|TURMOIL ≈ "তুমুল" + boil → টগবগ করে ফোটা বিশৃঙ্খলা।
+abound|a + BOUND (সীমা ছাড়িয়ে) → প্রচুর পরিমাণে থাকা।
+anterior|ante (আগে) → সামনের দিকে; posterior = পেছনের।
+atone|AT-ONE → ভুলের পর আবার এক (at one) হওয়া = প্রায়শ্চিত্ত করা।
+booty|BOOTY ≈ "বুট" (লুট) → লুটের মাল।
+cipher|cipher ≈ "শূন্য" (আরবি sifr) → শূন্য, তুচ্ছ লোক; সংকেত লিপিও।
+consign|con + sign → সই করে হাতে তুলে দেওয়া; consignment = চালান।
+decry|de + cry → চিৎকার করে নিন্দা করা।
+disclaim|dis + claim → দাবি অস্বীকার করা; disclaimer।
+efficacy|efficient → কার্যকারিতা; ওষুধের efficacy।
+exodus|ex (বাইরে) + odos (পথ) → দলে দলে বেরিয়ে যাওয়া, যেমন ঈদে ঢাকা ছাড়া।
+fuel|fuel = জ্বালানি → আগুনে ঘি ঢালা, উসকে দেওয়া।
+impregnable|im (না) + pregnable (দখলযোগ্য) → অজেয় দুর্গ।
+intricate|in + trick → অনেক কৌশলে প্যাঁচানো, জটিল।
+moratorium|mora (দেরি) → কিছু সময়ের জন্য স্থগিত; ঋণ পরিশোধে moratorium।
+panegyric|pan (সবাই) + egyric (gather) → সবাই জড়ো হয়ে প্রশংসা।
+presage|pre (আগে) + sage (ঋষি) → ঋষির মতো আগেই বলা = পূর্বাভাস দেওয়া।
+rationale|rational → যুক্তি, কারণ।
+savant|savant ≈ "সবজান্তা" → পণ্ডিত, বিদ্বান।
+subsidize|subsidy = ভর্তুকি → আর্থিক সহায়তা দেওয়া।
+uncanny|un + canny (বোধগম্য) → অদ্ভুত, অস্বাভাবিক।
+abrogate|ab (দূরে) + rogate (প্রস্তাব) → আইন বাতিল করা।
+anthology|anthos (ফুল) + logy (সংগ্রহ) → লেখার ফুলের তোড়া = সংকলন।
+atrophy|a (না) + trophy (পুষ্টি) → পুষ্টি না পেয়ে শুকিয়ে যাওয়া।
+botch|BOTCH ≈ "বাজে" → কাজ বাজেভাবে নষ্ট করা।
+circumnavigate|circum (চারদিকে) + navigate → পৃথিবী ঘুরে আসা।
+consolidate|con + solid → একসাথে শক্ত করে একত্র করা।
+deem|deem ≈ "দাম দেওয়া" → বিবেচনা করা, গণ্য করা।
+discomfit|dis + comfort → আরাম কেড়ে নিয়ে বিব্রত করা।
+effigy|এফিজি → "কুশপুত্তলিকা": নেতার effigy পোড়ানো।
+exorbitant|ex (বাইরে) + orbit (কক্ষপথ) → দাম কক্ষপথের বাইরে = অত্যধিক।
+fulminate|fulmen = বজ্র → বজ্রের মতো গর্জে নিন্দা করা।
+impresario|impress করে যে → অপেরা বা শোর আয়োজক।
+intrigue|in + trick → গোপন চক্রান্ত; আবার কৌতূহল জাগানোও।
+more|"মোর" → মুর/জলাভূমি, কাদা-ভরা মাঠ।
+parable|para (পাশে) + ble (রাখা) → গল্প পাশে রেখে নীতি শেখানো = উপমা-কাহিনি।
+presentiment|pre (আগে) + sentiment (অনুভূতি) → খারাপ কিছুর আগাম আভাস।
+raucous|RAU-cous ≈ "রাউ-রাউ" কুকুরের মতো কর্কশ চিৎকার।
+scant|scanty → সামান্য, অপর্যাপ্ত।
+substantiate|substance (প্রমাণের সারবস্তু) দেওয়া → প্রমাণ করা।
+underlying|under + lying → নিচে লুকিয়ে থাকা = মৌলিক, অন্তর্নিহিত।
+accede|ac + CEDE (ছেড়ে দেওয়া) → দাবি ছেড়ে দিয়ে রাজি হওয়া।
+antipodal|anti (উল্টো) + pod (পা) → পৃথিবীর উল্টো দিকে যাদের পা = বিপরীত মেরুর।
+attest|at + TEST → টেস্ট করে সাক্ষ্য দেওয়া, প্রত্যয়ন করা; attested copy!
+bracing|brace (শক্ত করা) → ঠান্ডা হাওয়া শরীর চাঙা করে।
+citadel|city + del → শহর রক্ষার দুর্গ, যেমন লালবাগ কেল্লা।
+conspicuous|con + spic (দেখা, spectacle) → সহজে চোখে পড়ে, স্পষ্ট।
+deficit|deficient → ঘাটতি; budget deficit।
+disconcert|dis + concert → কনসার্টে সুর কেটে গেলে যেমন অস্বস্তি = বিচলিত করা।
+elation|e + LATION ≈ "লাফানো" → খুশিতে লাফিয়ে ওঠা = উল্লাস।
+expiate|ex + pia (পবিত্র) → পাপ ধুয়ে প্রায়শ্চিত্ত করা।
+gaffe|GAFFE ≈ "গাফিলতি" → সামাজিক ভুল, বেফাঁস কথা।
+impromptu|in + prompt (তৈরি) → তৈরি না হয়েই, তাৎক্ষণিক।
+invidious|envy-dious → ঈর্ষা জাগায়, অন্যায্য।
+mores|morals-এর ভাই → সমাজের প্রথা ও নৈতিক রীতি।
+paragon|para (পাশে) + gon → সবার পাশে রেখে তুলনা করা আদর্শ = নিখুঁত দৃষ্টান্ত।
+presumably|presume (ধরে নেওয়া) → সম্ভবত।
+reactionary|react করে পেছনে ফেরে → প্রতিক্রিয়াশীল, পরিবর্তনবিরোধী।
+schism|SCHISM ≈ "ছিঁড়ে" যাওয়া → দলে ভাঙন, বিভেদ।
+subterfuge|subter (গোপনে) + fuge (পালানো, fugitive) → গোপনে পালানোর ছল।
+undermine|under + mine (খনি) → নিচ দিয়ে সুড়ঙ্গ খুঁড়ে দুর্বল করা।
+accentuate|accent দিয়ে জোর দেওয়া → গুরুত্ব আরোপ করা।
+antiquity|antique → প্রাচীনকাল।
+attribute|at + tribute → কারও প্রতি tribute = কৃতিত্ব আরোপ করা।
+brandish|BRAND-ish → তলোয়ার দেখিয়ে নিজের brand দেখানো = হুমকি দিয়ে অস্ত্র নাড়ানো।
+clandestine|clan (গোষ্ঠী) + destine → গোষ্ঠীর গোপন ভাগ্য-পরিকল্পনা = গোপন, চোরাগোপ্তা।
+consternation|con + STERN → হঠাৎ stern খবরে হতবিহ্বল।
+defile|de + FILE → ফাইলে কালি ফেলে নোংরা করা = কলুষিত করা।
+discourse|dis + course → কোর্স জুড়ে আলোচনা, বক্তৃতা।
+electorate|elect (নির্বাচন) → ভোটারগণ।
+explicate|ex + plic (ভাঁজ) → ভাঁজ খুলে খুলে ব্যাখ্যা করা।
+galvanize|galvanometer-এর বিদ্যুৎ ঝটকা → হঠাৎ উজ্জীবিত করা।
+improvise|im (না) + provise (provide আগে) → আগে প্রস্তুতি নেই, তখনই বানিয়ে ফেলা।
+inviolate|in (না) + violate → যার লঙ্ঘন হয়নি, অক্ষত।
+motif|motive → বারবার ফিরে আসা মূলভাব বা নকশা।
+parallel|রেলের দুই লাইন parallel → সমান্তরাল, সদৃশ।
+presuppose|pre + suppose → আগে থেকে ধরে নেওয়া।
+rebuff|re + BUFF (ধাক্কা) → ফিরিয়ে ধাক্কা = রূঢ় প্রত্যাখ্যান।
+scorn|SCORN ≈ "স্কোর নাই" → তোমার কোনো স্কোর নাই, ঘৃণাভরে তাচ্ছিল্য।
+suffice|SUFFICIENT → যথেষ্ট হওয়া।
+underpinning|under + pin → নিচে পিন দিয়ে ঠেকনা = ভিত্তি।
+access|ACCESS card → ঢোকার অধিকার।
+aperture|ক্যামেরার aperture → ছিদ্র, ফাঁক।
+augur|AUGUR ≈ "অগ্রিম" → অগ্রিম লক্ষণ দেখানো।
+bravado|BRAVE-ado → ভান-করা সাহস, বাহাদুরি।
+classic|classic = সেরা, চিরকালীন → প্রথম শ্রেণির।
+constituency|constitution অনুযায়ী এলাকা → নির্বাচনী এলাকা/ভোটারগণ।
+deft|DEFT ≈ "দক্ষ" → ক্ষিপ্র ও দক্ষ হাত।
+discrepancy|dis + crepancy (crack) → হিসাবে ফাটল = গরমিল।
+elegy|ELEGY ≈ "eulogy-র কবিতা" → শোককবিতা।
+exposition|expose করা → বিস্তারিত ব্যাখ্যা; প্রদর্শনীও।
+gambit|GAMBLE-it → দাবার প্রথম চালে একটা গুটি জুয়া = সুবিধা নেওয়ার কৌশল।
+impunity|im (না) + punish → শাস্তি ছাড়া পার পাওয়া = দায়মুক্তি।
+iridescent|iris (রংধনু-দেবী) → রংধনুর মতো ঝিকমিক করা।
+motley|MOT-LEY ≈ "মটলি" → মটরের মতো নানা রঙের মিশ্রণ = পাঁচমিশালি।
+paranoia|para (বাইরে) + noia (মন) → মন বাইরে চলে যাওয়া, সবাইকে শত্রু ভাবা।
+primal|prime → প্রথম, আদিম।
+recidivism|re (আবার) + cid (পড়া) → আবার অপরাধে পড়া।
+seamless|seam (সেলাই) নেই → নিখুঁত, জোড়াহীন।
+suffrage|SUFFRAGE ≈ "সাফ রায়" → ভোটের অধিকার।
+underscore|under + score (দাগ) → নিচে দাগ টেনে জোর দেওয়া।
+acclaim|ac + CLAIM (চিৎকার) → উচ্ছ্বসিত প্রশংসা।
+apex|APEX → ত্রিভুজের চূড়া, শীর্ষবিন্দু।
+august|August মাসে রাজা Augustus → রাজকীয়, মর্যাদাপূর্ণ।
+brawn|BRAWN ≈ "brown" মাংস → পেশিশক্তি।
+cleave|cleave-এর দুই অর্থ: আঁকড়ে থাকা আর চিরে ফেলা; এখানে আঁকড়ে থাকা।
+contempt|con + TEMPT → লোভ দেখালেও তাচ্ছিল্য = অবজ্ঞা।
+defunct|de + FUNCT (function) → আর function করে না = বিলুপ্ত।
+discursive|dis + cursive (দৌড়) → এদিক-ওদিক দৌড়ানো কথা = অপ্রাসঙ্গিক ঘুরপথে বলা।
+elite|elect-এর বাছাই করা → অভিজাত শ্রেণি।
+expostulate|ex + postulate (দাবি) → যুক্তি দিয়ে আপত্তি জানানো, বোঝানো।
+gamut|গামুট → সা-রে-গা-মা পুরো স্কেল = পুরো পরিসর।
+inadvertent|in (না) + advert (মনোযোগ) → অনিচ্ছাকৃত।
+jaunt|JAUNT ≈ "জান্ট" → জান্টিতে ছোট আনন্দভ্রমণ।
+municipal|municipality → পৌরসভা সংক্রান্ত।
+paranormal|para (বাইরে) + normal → স্বাভাবিকের বাইরে, অলৌকিক।
+pristine|PRIS-tine ≈ "প্রিস্টিন" → প্রথম দিনের মতো ঝকঝকে, অকলুষিত।
+redeem|re + deem → আবার কিনে নেওয়া; coupon redeem করা।
+secede|se (আলাদা) + cede (যাওয়া) → জোট থেকে আলাদা হয়ে যাওয়া।
+suffuse|suf + fuse (ঢালা) → রঙ বা আলোয় ভরিয়ে দেওয়া।
+underwrite|under-এ সই করা → দায়িত্ব নেওয়া, পৃষ্ঠপোষকতা।
+accord|ac + CORD (হৃদয়, cordial) → হৃদয়ে-হৃদয়ে মিল = চুক্তি।
+apogee|apo (দূরে) + gee (geo, পৃথিবী) → পৃথিবী থেকে সবচেয়ে দূরের বিন্দু, চরম শিখর।
+auspices|auspicious (শুভ) → কারও শুভ ছত্রছায়ায়, পৃষ্ঠপোষকতায়।
+brazen|BRAZEN ≈ brass (পিতল) → পিতলের মতো শক্ত মুখ = বেহায়া।
+climatic|climate → জলবায়ু সংক্রান্ত (climactic নয়!)।
+continuum|continue → ধারাবাহিক, অবিচ্ছিন্ন পরিসর।
+degrade|de + grade → গ্রেড নামিয়ে দেওয়া।
+disgruntle|dis + GRUNT (ঘোঁত ঘোঁত) → অসন্তুষ্ট হয়ে ঘোঁত ঘোঁত করা।
+elocution|e + locu (বলা) → সুন্দর বলার কলা = বাগ্মিতা।
+expunge|ex + PUNGE (sponge) → স্পঞ্জ দিয়ে মুছে ফেলা।
+garner|GARNER ≈ "গোলা" (granary) → গোলায় তোলা = সংগ্রহ করা।
+inalienable|in (না) + alien (পরের) → যা অন্যের হাতে দেওয়া যায় না = অবিচ্ছেদ্য অধিকার।
+jingoism|jingo → যুদ্ধবাজ উগ্র দেশপ্রেম।
+muse|MUSEum-এ দাঁড়িয়ে ভাবা → চিন্তা করা।
+paroxysm|para + oxy (তীক্ষ্ণ) → হঠাৎ তীব্র আবেগ বা কাশির দমক।
+privation|private → সুযোগ-সুবিধা থেকে বঞ্চিত = অভাব।
+redress|re + dress → ক্ষত আবার ড্রেসিং করা = প্রতিকার।
+seclusion|se (আলাদা) + clude (বন্ধ) → আলাদা বন্ধ ঘরে = নির্জনতা।
+sumptuous|SUMPTUOUS ≈ "sum" (বিরাট অঙ্ক) খরচ → জাঁকজমকপূর্ণ।
+unilateral|uni (এক) + lateral (পাশ) → একতরফা।
+accouterments|ac + couture (পোশাক) → পোশাক আর সাজসরঞ্জাম।
+apoplexy|apo + plexy (আঘাত) → স্ট্রোকের আঘাত; রাগে অজ্ঞান।
+auxiliary|AUX cable → সহায়ক, অতিরিক্ত।
+breach|BREAK-এর মতো → চুক্তি ভঙ্গ, ফাটল।
+cloister|CLOSE-ter → বন্ধ, নির্জন মঠের বারান্দা।
+contraband|contra (বিরুদ্ধে) + band (ban, নিষেধ) → নিষিদ্ধ চোরাচালানি মাল।
+deign|DEIGN ≈ "দয়া করে" নামা → অহংকারে করুণা করে রাজি হওয়া।
+dismal|dis + MAL (খারাপ) → বিষণ্ণ, নিরানন্দ।
+emaciate|e + maci (meager) → হাড্ডিসার হয়ে যাওয়া।
+exquisite|ex + quisite (খোঁজা) → খুঁজে বের করা অপূর্ব জিনিস।
+gastronomy|gastro (পেট) → খাদ্যবিলাস, ভোজনশিল্প।
+incarnation|in + carn (মাংস) → মাংসের দেহে আসা = অবতার।
+jocular|joke-ular → রসিক।
+muster|MUSTER ≈ "মাস্টার" রোল কল → জড়ো করা।
+partition|part → ভাগ; ১৯৪৭-এর দেশভাগ = Partition।
+proclaim|pro + claim → জোরে ঘোষণা করা।
+referendum|refer to people → গণভোট।
+sect|SECTION → ধর্মের একটা section = সম্প্রদায়।
+supersede|super (উপরে) + sede (বসা) → উপরে বসে জায়গা নিয়ে নেওয়া।
+usury|USE + you → তোমাকে use করে চড়া সুদ নেওয়া।
+accrue|ac + CRUE (crescent, বাড়া) → জমতে জমতে বাড়া।
+apostasy|apo (দূরে) + stasy (দাঁড়ানো) → বিশ্বাস থেকে দূরে সরে দাঁড়ানো = ধর্মত্যাগ।
+avail|a + VAIL (value) → কাজে লাগা; avail the opportunity।
+bristle|ব্রাশের bristle-এর মতো রাগে লোম খাড়া হয়ে যাওয়া।
+clone|ক্লোন ভেড়া Dolly → হুবহু প্রতিলিপি।
+contretemps|contre (বিরুদ্ধ) + temps (সময়) → ভুল সময়ে ঘটা বিব্রতকর ঘটনা।
+deity|DEI (ঈশ্বর) → দেবতা।
+dismay|dis + MAY → "May I?" প্রশ্নে "না!" শুনে হতাশ ও ভীত।
+emanate|e + MAN (প্রবাহ) → উৎস থেকে বের হয়ে আসা।
+extant|ex + TANT (stand) → এখনো দাঁড়িয়ে আছে = বিদ্যমান।
+generic|general → সাধারণ, ব্র্যান্ডহীন; generic medicine।
+incendiary|in + cend (জ্বলা, candle) → আগুন লাগানো, উসকানিমূলক।
+jubilation|JUBILEE → বিজয়-উল্লাস।
+mystic|mystery → রহস্যময়, আধ্যাত্মিক।
+pastoral|pasture (চারণভূমি) → গ্রামীণ, রাখালি।
+procure|pro + CURE → চেষ্টা করে জোগাড় করা।
+refractory|refract (ভেঙে বাঁকা) → বাঁকা স্বভাবের, অবাধ্য।
+sedentary|sed (বসা, sedan) → বসে বসে কাটানো জীবন।
+supine|SUPINE ≈ "সুপাইন" → সুপ খেয়ে চিত হয়ে শুয়ে থাকা।
+vacuous|VACUUM → ফাঁকা মাথা, অন্তঃসারশূন্য।
+acquisitive|acquire → লোভী, সংগ্রহপ্রবণ।
+appalling|PALE হয়ে যাওয়ার মতো → ভয়াবহ।
+aversion|a (দূরে) + vert (ঘোরা) → মুখ ফিরিয়ে নেওয়া = বিতৃষ্ণা।
+bromide|BRO-mide → "Bro, এটা সবাই জানে!" = ঘ্যানঘেনে পুরোনো বুলি।
+clout|CLOUT ≈ "কিল-আউট" → জোরে ঘুষি; প্রভাবও।
+contumely|CON-tumely ≈ "কটু মেলি" → কটু কথা, অপমান।
+dejected|de (নিচে) + ject (ছোড়া) → নিচে ছুড়ে ফেলা মন = বিষণ্ণ।
+dispassionate|dis + passion → আবেগহীন, নিরপেক্ষ।
+emancipate|e + man (হাত) + cip (ধরা) → হাতের বাঁধন খুলে দেওয়া = মুক্ত করা।
+extort|ex + tort (মোচড়) → মুচড়ে আদায় করা = চাঁদাবাজি।
+genesis|GENE → উৎপত্তি; Bible-এর প্রথম অধ্যায়।
+inclination|incline (ঢাল) → ঝোঁক, প্রবণতা।
+junction|জংশন স্টেশন → মিলনস্থল।
+nebulous|NEBULA (মহাকাশের মেঘ) → ঝাপসা, অস্পষ্ট।
+pathos|path (অনুভূতি, sympathy) → করুণ রস।
+progeny|pro + gen (জন্ম) → সন্তানসন্ততি।
+regime|REGIME ≈ "রাজ" → শাসনব্যবস্থা।
+self-made|নিজে নিজে বানানো → নিজের চেষ্টায় সফল।
+supplication|supply করা প্রার্থনা → বিনীত প্রার্থনা।
+vagary|VAGUE + ary → খামখেয়ালি।
+acquit|ac + QUIT → মামলা থেকে quit করিয়ে দেওয়া = বেকসুর খালাস।
+apparition|APPEAR → হঠাৎ appear করা ভূত = প্রেতমূর্তি।
+avert|a (দূরে) + vert (ঘোরানো) → চোখ ঘুরিয়ে নেওয়া; বিপদ এড়ানো।
+brouhaha|ব্রু-হা-হা → "হা-হা-হৈ-চৈ" = হট্টগোল।
+cloy|CLOY ≈ "ক্লয়" → অতিরিক্ত মিষ্টি খেয়ে বমি-বমি ভাব।
+conundrum|CON-UN-DRUM → ড্রামের ভেতর ধাঁধা, সমাধানহীন সমস্যা।
+delectable|delight → সুস্বাদু, মনোরম।
+disperse|dis + sperse (ছড়ানো) → ছত্রভঙ্গ করা।
+embargo|em + BAR (বাধা) + go → জাহাজ যেতে বাধা = নিষেধাজ্ঞা।
+extremity|extreme → সবচেয়ে প্রান্ত, হাত-পা।
+genocide|geno (জাতি) + cide (হত্যা) → গণহত্যা; ১৯৭১-এর বাংলাদেশ গণহত্যা।
+inculcate|in + calc (গোড়ালি) → গোড়ালি দিয়ে চেপে চেপে ঢোকানো = বারবার বলে মনে গেঁথে দেওয়া।
+junta|জান্তা → "সব জান্তা" সামরিক দল = অভ্যুত্থানের পর শাসনকারী গোষ্ঠী।
+nemesis|NEMESIS ≈ "নেমেসিস" → গ্রিক প্রতিশোধের দেবী; চির-প্রতিদ্বন্দ্বী।
+patina|PATINA ≈ "পাতিনা" → পুরোনো তামার পাতিলের সবুজ আস্তরণ।
+propagate|pro + PAGATE (জন্ম) → বংশবিস্তার; প্রচার করা।
+regimen|regime (শাসন) → নিয়ন্ত্রিত দিনচর্যা; diet regimen।
+sententious|sentence-এ sentence-এ উপদেশ → নীতিবাক্য ঝাড়া।
+suppress|sup (নিচে) + press → চেপে দমন করা।
+vanquish|VAN + quish (squish) → ভ্যান দিয়ে পিষে ফেলা = পরাজিত করা।
+acronym|acro (শীর্ষ) + nym (নাম) → নামের প্রথম অক্ষরগুলো, যেমন NASA, BUET।
+appellation|appeal করে ডাকা → নাম, উপাধি।
+avid|AVID ≈ "আবিদ" → আবিদ বই পেলেই গোগ্রাসে পড়ে = আগ্রহী।
+brusque|BRUSQUE ≈ brush → ব্রাশ দিয়ে ঝেড়ে ফেলার মতো রূঢ় ব্যবহার।
+coddle|CUDDLE → জড়িয়ে আদর দিয়ে নষ্ট করা।
+convene|con (একসাথে) + vene (আসা) → সভা ডাকা।
+delinquent|de + linquent (ছেড়ে দেওয়া) → দায়িত্ব ছেড়ে দেওয়া; কিশোর অপরাধী।
+dispirit|dis + spirit → মনোবল ভেঙে দেওয়া।
+embellish|em + BELLE (সুন্দরী) → সুন্দর করে সাজানো, রঙ চড়ানো।
+exuberant|ex + uber (প্রচুর) → উচ্ছ্বাসে উপচে পড়া।
+germane|GERMANE ≈ "germ" (বীজ) → বিষয়ের বীজের সঙ্গে সম্পর্কিত = প্রাসঙ্গিক।
+incumbent|in + cumb (শোয়া) → চেয়ারে শুয়ে আছেন যিনি = বর্তমান পদধারী।
+larceny|LARCENY ≈ "লাড়সেনি" → চুরি।
+neophyte|neo (নতুন) + phyte (চারা) → নতুন চারাগাছ = শিক্ষানবিশ।
+patrimony|patri (পিতা) → পিতার কাছ থেকে পাওয়া সম্পত্তি।
+propound|pro (সামনে) + pound (রাখা) → সামনে প্রস্তাব রাখা।
+remission|re + mission → রোগের মিশন বন্ধ = রোগ উপশম।
+serene|SERENE ≈ "সিরিন" (শান্ত মেয়ের নাম) → প্রশান্ত।
+surmise|sur + MISE (মনে হয়) → আন্দাজ করা।
+veneer|কাঠের veneer → উপরের পাতলা চকচকে আবরণ; লোক-দেখানো ভাব।
+ad-lib|ad libitum = ইচ্ছেমতো → স্ক্রিপ্ট ছাড়া মুখে মুখে বলা।
+appendage|APPENDIX → যুক্ত অংশ, অঙ্গ।
+bacchanal|Bacchus = মদের দেবতা → মদ্যপ হুল্লোড়বাজ।
+buffoon|BUFFOON ≈ "বাফুন" → ফুঁ দিয়ে বেলুন ফাটানো ভাঁড়।
+cogitate|COG (মেশিনের চাকা) ঘোরানো → মাথার চাকা ঘুরিয়ে গভীর চিন্তা।
+conversant|converse (কথা বলা) → কথা বলতে পারে মানে জানে = অভিজ্ঞ।
+delve|DELVE ≈ "dig" → গভীরে খুঁড়ে খোঁজা।
+disposition|dis + position → মনের অবস্থান = মেজাজ, স্বভাব।
+embroil|em + BROIL (ভাজা) → ঝগড়ার কড়াইয়ে জড়িয়ে ফেলা।
+facade|FACE → বাড়ির সামনের মুখ; লোক-দেখানো রূপ।
+ghastly|GHOST-ly → ভূতের মতো ভয়ংকর।
+incursion|in + cur (দৌড়) → ভেতরে দৌড়ে ঢুকে আক্রমণ।
+lascivious|LASCI ≈ "lusty" → কামুক।
+nirvana|নির্বাণ → বৌদ্ধ ধর্মে মুক্তি, পরম শান্তি।
+peculiar|PECULIAR ≈ "পেকুলিয়ার" → অদ্ভুত, অস্বাভাবিক।
+protocol|PROTO (প্রথম) + col → প্রথা মেনে চলা কূটনৈতিক রীতি।
+remuneration|re + MUNER (উপহার, money) → পারিশ্রমিক।
+serpentine|SERPENT (সাপ) → সাপের মতো আঁকাবাঁকা।
+surreal|sur (উপরে) + real → বাস্তবের উপরে, স্বপ্নের মতো।
+verdant|VERD (green, vert) → সবুজ-শ্যামল।
+adduce|ad + duce (আনা) → যুক্তি বা প্রমাণ হিসেবে সামনে আনা।
+apportion|ap + PORTION → ভাগে ভাগে বণ্টন।
+baleful|BALE (মন্দ) + ful → অনিষ্টকর দৃষ্টি।
+bulwark|BULL + WALL → ষাঁড়ের মতো শক্ত প্রাচীর।
+cohort|co + HORT (দল) → একই ব্যাচের দল।
+converse|converse দুই অর্থ: কথোপকথন ও বিপরীত; এখানে বিপরীত।
+demeanor|DEMEANOR ≈ "দামি manner" → আচার-আচরণ।
+disproportionate|dis + proportion → অনুপাতহীন, অসম।
+embryonic|EMBRYO (ভ্রূণ) → প্রাথমিক পর্যায়ের।
+facet|FACE-t → হীরার এক একটা মুখ; কোনো বিষয়ের দিক।
+gratis|GRATIS ≈ "gratitude-এ দেওয়া" → বিনামূল্যে।
+indict|IN-DICT (বলা) → আদালতে অভিযোগ বলা; উচ্চারণ "ইন-ডাইট"।
+lavish|LAVA-ish → লাভার মতো ঢেলে দেওয়া = দরাজ হাতে খরচ।
+noisome|NOISE নয়! → noisome = দুর্গন্ধময়, জঘন্য।
+perpetrator|per + PETR (করা) → যে অপরাধটা করেছে।
+provocation|pro + voc (ডাক) → উসকানি দিয়ে ডাকা।
+rend|REND ≈ "rent/torn" → ছিঁড়ে ফেলা।
+shackle|SHACKLE ≈ "শিকল" → হাতকড়া।
+susceptible|sus + cept (নেওয়া) → সহজে নিয়ে নেয় = সংবেদনশীল।
+verge|VERGE ≈ "edge" → কিনারা; on the verge of tears।
+adjourn|ad + JOURN (দিন, journal) → অন্য দিনে মুলতবি।
+apposite|apposite ≈ appropriate → যথাযথ।
+balk|BALK ≈ "বাঁক" → ঘোড়া বাঁক নিয়ে লাফ দিতে অস্বীকার করে।
+cabal|CABAL ≈ "কাবাল" → ছোট গোপন ষড়যন্ত্রকারী দল।
+commemorate|com + MEMOR (মনে রাখা) → স্মরণ করা।
+convey|con + VEY (way) → পথ দিয়ে পৌঁছে দেওয়া; conveyor belt।
+demise|de + MISE (missed) → জীবন miss হয়ে যাওয়া = মৃত্যু।
+disquiet|dis + quiet → শান্তি নষ্ট করা।
+emissary|e + MISS (পাঠানো, mission) → প্রেরিত দূত।
+fallacy|FALL + acy → যুক্তি পড়ে যায় = ভ্রান্ত ধারণা।
+grievous|GRIEF → গুরুতর, মর্মান্তিক।
+induce|in + duce (টেনে আনা) → প্ররোচিত করা।
+lax|LAX ≈ relax → ঢিলেঢালা, অসতর্ক।
+nomadic|NOMAD = যাযাবর → ঘুরে বেড়ানো।
+perpetuate|PERPETUAL → চিরস্থায়ী করা।
+prowess|PROW-ess ≈ "pro" → প্রো-লেভেলের দক্ষতা, বীরত্ব।
+render|RENDER → কম্পিউটারে ছবি render করে বানানো = তৈরি করা।
+shibboleth|শিব্বোলেথ → দলের গোপন পাসওয়ার্ড শব্দ; বাইবেলের পরীক্ষা-শব্দ।
+sweeping|SWEEP (ঝাড়ু) সব কিছু ঝেড়ে → ব্যাপক।
+verity|VERIFY → সত্যতা।
+adjunct|ad + JUNCT (junction) → সংযুক্ত অংশ।
+appraise|ap + PRAISE (মূল্য, price) → মূল্যায়ন করা।
+ballyhoo|BALLY-HOO ≈ "বেলুন-হৈহৈ" → হৈচৈপূর্ণ বিজ্ঞাপন।
+cache|CACHE ≈ "cash" লুকানো → গোপন ভাণ্ডার; browser cache।
+commiserate|com (সঙ্গে) + MISER (দুঃখ, misery) → দুঃখে সমবেদনা জানানো।
+conviction|CONVINCE → দৃঢ় বিশ্বাস।
+demography|demo (মানুষ) + graph → জনসংখ্যার পরিসংখ্যান।
+dissemble|dis + SEMBLE (মতো দেখানো) → আসল চেহারা লুকানো।
+empathy|em + PATH (অনুভূতি) → অন্যের জুতায় পা রেখে অনুভব করা।
+fathom|FATHOM = সমুদ্রের গভীরতা মাপার একক → গভীরভাবে বোঝা।
+grimace|GRIM + face → মুখ বাঁকানো।
+ineluctable|in (না) + eluct (লড়ে বের হওয়া) → যা এড়ানো যায় না।
+layman|LAY (সাধারণ) + man → সাধারণ মানুষ, অ-বিশেষজ্ঞ।
+nomenclature|nomen (নাম) + clature (call) → নামকরণ পদ্ধতি।
+perverse|per + verse (ঘোরা) → উল্টো দিকে ঘোরা = বিকৃত, একগুঁয়ে।
+prurient|PRURIENT ≈ "প্রুরি" চুলকানি → কামুক কৌতূহল।
+repartee|re + PARTY → পার্টিতে চটপট মজার উত্তর।
+shrewd|SHREWD ≈ shrew (ছুঁচো) → ছুঁচোর মতো চালাক।
+systemic|SYSTEM-wide → পুরো সিস্টেমে ছড়ানো।
+vie|VIE ≈ "via" প্রতিযোগিতা → প্রতিদ্বন্দ্বিতা করা।
+advent|ad + VENT (আসা) → আগমন।
+apprise|ap + PRISE (inform) → অবহিত করা (appraise নয়!)।
+balm|BALM ≈ "বাম" → মলম; সান্ত্বনা।
+calamity|CALAMITY ≈ "কলমিতে" বন্যা → বিপর্যয়।
+commodious|COMMODE-এর মতো বড় → প্রশস্ত।
+convolution|con + volv (পেঁচানো) → প্যাঁচ, জটিলতা।
+demur|DEMUR ≈ "দেরি করে আপত্তি" → আপত্তি তোলা।
+dissent|dis + SENT (sense) → ভিন্নমত পোষণ।
+empower|em + POWER → ক্ষমতা দেওয়া।
+faux|FAUX ≈ "ফো" (ফালতু) → নকল; faux leather।
+guise|GUISE ≈ disguise → ছদ্মবেশ, বাহ্যিক রূপ।
+ineradicable|in + eradicate (মূলোৎপাটন) → যাকে উপড়ানো যায় না।
+liaison|LIAISON ≈ "লিয়াজোঁ" → যোগাযোগ, সম্পর্ক।
+nonchalant|non + chalant (চিন্তা) → গা-ছাড়া ভাব।
+phantasm|PHANTOM → ভূত, কল্পমূর্তি।
+pseudonym|pseudo (মিথ্যা) + nym (নাম) → ছদ্মনাম।
+replicate|REPLICA → হুবহু প্রতিলিপি বানানো।
+singular|SINGLE → অনন্য, অসাধারণ।
+tactical|TACTIC → কৌশলগত।
+vigilant|VIGIL (রাত জাগা) → সদা সতর্ক।
+adventitious|ADVENTure-এ হঠাৎ পাওয়া → আকস্মিক।
+appurtenance|ap + PERTAIN (সম্পর্কিত) → আনুষঙ্গিক জিনিস।
+bandy|BANDY ≈ "badminton" → কথা এদিক-ওদিক ছোড়াছুড়ি।
+callous|CALLUS (কড়া পড়া চামড়া) → অনুভূতিহীন।
+compatible|com + PAT (অনুভব) → মিলমিশ হয়।
+cordial|cor (হৃদয়) → আন্তরিক।
+demure|DE-MURE ≈ "মুড়ি" খাওয়া লাজুক মেয়ে → লাজুক।
+disservice|dis + service → ক্ষতি করা।
+endear|en + DEAR → প্রিয় করে তোলা।
+fawn|FAWN = হরিণছানা → হরিণছানার মতো তোষামোদ, আদর দেখানো।
+habituate|HABIT → অভ্যস্ত করা।
+inflammatory|in + FLAME → আগুন লাগানো, উসকানিমূলক।
+licentious|LICENSE পেয়ে বেপরোয়া → নৈতিক বাঁধনহীন, লম্পট।
+nullify|NULL করা → বাতিল করা।
+phlegmatic|PHLEGM (কফ) → কফের মতো ঠান্ডা স্বভাব = নিস্পৃহ।
+psyche|PSYCHE → মনস্তত্ত্ব; আত্মা।
+repose|re + POSE (রাখা) → বিশ্রামে শরীর রাখা।
+skirmish|SKIRMISH ≈ "স্কার্মিশ" → ছোটখাটো সংঘর্ষ।
+taint|TAINT ≈ "tint" (রঙ) → দাগ লাগানো, কলুষিত।
+vignette|VIGNETTE ≈ "vine" (লতা) → লতাপাতার ছোট নকশা; ছোট বর্ণনা।
+advocate|ad + VOC (ডাক) → কারও পক্ষে কথা বলা; উকিল।
+apropos|à propos (ফরাসি) → প্রসঙ্গত, যথাযথ।
+banter|BANTER ≈ "বান্টার" → বন্ধুদের হালকা খুনসুটি।
+calumny|CALUMNY ≈ "কলঙ্ক" → মিথ্যা অপবাদ।
+competent|COMPETE করতে পারে → দক্ষ।
+corollary|COROLLA (ফুলের পাপড়ি) → মূল উপপাদ্য থেকে ফোটা সিদ্ধান্ত = অনুসিদ্ধান্ত।
+denomination|de + NOMIN (নাম) → নাম দিয়ে শ্রেণিবিভাগ; নোটের মূল্যমান।
+dissident|dis + SID (বসা) → আলাদা বসে থাকা বিরোধী।
+engaging|ENGAGE → মন কাড়ে।
+feign|FEIGN ≈ "fake" → ভান করা।
+halcyon|HALCYON = কিংফিশার পাখি, যার জন্য সমুদ্র শান্ত থাকে → শান্তিময়।
+influx|in + FLUX (প্রবাহ) → আগমন-স্রোত।
+limpid|LIMPID ≈ "liquid" → স্বচ্ছ পরিষ্কার।
+obeisance|OBEY → মাথা নত করে সম্মান।
+pilgrimage|PILGRIM (তীর্থযাত্রী) → তীর্থযাত্রা; হজ।
+pummel|PUMMEL ≈ "pump" → পাম্পের মতো ঘুসি মারা।
+repress|re + PRESS → চেপে রাখা।
+skittish|SKITTISH ≈ "skate" → স্কেটিংয়ের মতো চঞ্চল, ভীতু।
+tedium|TEDIOUS → একঘেয়েমি।
+viscous|VISCOUS ≈ "ভিসকাস" → মধুর মতো ঘন।
+affidavit|AFFIDAVIT ≈ "এফিডেভিট" → নোটারির সামনে শপথ করা হলফনামা।
+apt|APT ≈ "adapt" করা যায় এমন → উপযুক্ত।
+baroque|BAROQUE ≈ "বারো রকম" নকশা → অতিরিক্ত অলংকৃত।
+canon|CANON ≈ "কানুন" → ধর্মীয় বিধি, নিয়ম।
+compile|com + PILE (স্তূপ) → একত্র করা।
+corporeal|CORPSE/corpus (দেহ) → দৈহিক, বস্তুগত।
+denote|de + NOTE → চিহ্ন দিয়ে বোঝানো।
+dissuade|dis + SUADE (persuade) → নিরুৎসাহিত করা।
+enmity|ENEMY → শত্রুতা।
+fester|FESTER ≈ "ফোস্কা" পেকে পুঁজ → ক্ষত পচে যাওয়া।
+harass|HARASS ≈ "হয়রান" → উত্ত্যক্ত করা।
+infraction|in + FRACT (ভাঙা, fracture) → নিয়ম ভাঙা।
+listless|LIST-less → To-do list নেই, ঝিমিয়ে থাকা।
+objective|OBJECT-এর মতো, আবেগহীন → নিরপেক্ষ।
+placebo|PLACEBO ≈ "please" (খুশি করব) → মন ভোলানো ভুয়া ওষুধ।
+punctilious|PUNCTUAL + details → খুঁটিনাটিতে নিখুঁত।
+reprimand|re + PRIMAND (চাপা) → কড়া তিরস্কার।
+slake|SLAKE ≈ "lake" → লেকের পানিতে তৃষ্ণা মেটানো।
+teem|TEEM ≈ "team" → পুরো টিমের ভিড় = গিজগিজ করা।
+vivacious|VIVA (জীবন) → প্রাণবন্ত।
+affiliate|af + FILI (সন্তান) → সন্তানের মতো যুক্ত হওয়া; affiliated college।
+archipelago|ARCHI (প্রধান) + pelagos (সাগর) → দ্বীপপুঞ্জ, যেমন মালদ্বীপ।
+barrage|BARRAGE = ফারাক্কা ব্যারাজ → গোলাবর্ষণ বা প্রশ্নের তুবড়ি।
+cant|CANT ≈ "can't" মন থেকে বলতে পারে না → ভণ্ড বুলি।
+comply|COMPLY ≈ "complete" করে মানা → মেনে চলা।
+correlation|co + RELATION → পারস্পরিক সম্পর্ক।
+denounce|de + NOUNCE (announce) → প্রকাশ্যে নিন্দা।
+distinct|DISTINCT ≈ distinguish → আলাদা, স্পষ্ট।
+ennui|ENNUI ≈ "অনুই" → অলস দুপুরের একঘেয়েমি।
+fetish|FETISH ≈ "ফেটিশ" → অন্ধভক্তি বা আচ্ছন্নতা।
+harbinger|HARBINGER ≈ "হরবিঞ্জার" → আগমনী বার্তাবাহক; কোকিল বসন্তের harbinger।
+infrastructure|infra (নিচে) + structure → অবকাঠামো; পদ্মা সেতু।
+litany|LITANY ≈ list → দীর্ঘ তালিকা, প্রার্থনা।
+obtrusive|ob + TRUDE (ঠেলা, intrude) → গায়ে পড়া, দৃষ্টিকটু।
+platonic|PLATO → দার্শনিক প্লেটোর মতো শুধু মনের সম্পর্ক।
+pundit|PUNDIT = পণ্ডিত → বিশেষজ্ঞ।
+reprisal|re + PRISAL (seize) → প্রতিশোধ।
+solace|SOLACE ≈ "সোলেস" → সান্ত্বনা।
+temporal|TEMPO (সময়) → সময়গত, পার্থিব।
+vogue|VOGUE ম্যাগাজিন → ফ্যাশন, প্রচলন।
+affliction|af + FLICT (আঘাত, conflict) → কষ্ট।
+archives|ARCHIVE ফোল্ডার → মহাফেজখানা।
+bauble|BAUBLE ≈ "বাবল" → বুদবুদের মতো ঠুনকো অলংকার।
+canvass|CANVAS ব্যাগ নিয়ে ঘরে ঘরে → ভোট চাওয়া।
+composed|com + POSED → স্থির পোজে = শান্ত।
+corrosive|COR + RODE (কুরে খাওয়া) → ক্ষয়কারী।
+depict|de + PICT (picture) → চিত্রিত করা।
+diurnal|DI (day) + urnal → দিনের বেলার; নিশাচরের উল্টো।
+ensue|en + SUE (follow, sequel) → পরে ঘটা।
+fiasco|FIASCO ≈ "ফিয়াসকো" → চরম ব্যর্থতা।
+harp|HARP বাজনায় একই তার বারবার → একই কথা বারবার বলা।
+infringe|in + FRINGE (কিনারা) → সীমা পেরিয়ে লঙ্ঘন।
+livid|LIVID ≈ "lived through blows" → মার খেয়ে নীল; রাগে লাল।
+obviate|OBVIOUS করে সরিয়ে দেওয়া → প্রয়োজন দূর করা।
+plausible|PLAUS (applause) → হাততালি পাওয়ার মতো বিশ্বাসযোগ্য।
+pungent|PUNG ≈ "পুং" (puncture) → নাকে খোঁচা দেওয়া ঝাঁঝালো।
+reprobate|re + PROBATE (প্রমাণিত) → নষ্ট প্রমাণিত লোক।
+solidarity|SOLID → একতা।
+temporize|TEMPORARY সময় কাটানো → কালক্ষেপণ।
+voluminous|VOLUME → বিশাল আয়তনের।
+afford|AFFORD ≈ "offer" → দেওয়া।
+arid|ARID ≈ "আরিদ" → আরবের মরুভূমির মতো শুষ্ক।
+bedlam|BEDLAM = লন্ডনের পুরোনো পাগলা গারদ (Bethlehem) → হট্টগোল।
+capacious|CAPACITY → প্রশস্ত।
+compromise|com + PROMISE → দুজনেই প্রতিশ্রুতি দিয়ে ছাড় দেওয়া = আপস।
+corrugated|ঢেউটিন = corrugated iron sheet → ঢেউখেলানো।
+deplete|de + PLETE (পূর্ণ, complete) → খালি করা।
+divine|DIVINE → দৈব শক্তিতে বুঝে ফেলা = অনুমান করা।
+entail|en + TAIL (লেজ) → লেজের মতো সঙ্গে আসা।
+fiat|FIAT ≈ "ফিয়াট" → "করো!" = হুকুম।
+harry|HARRY ≈ "হয়রান" → বারবার হয়রানি।
+infuse|in + FUSE (ঢালা) → ভেতরে ঢেলে মেশানো; tea infusion।
+loath|LOATH ≈ "লাথ" → লাথি খেয়েও রাজি না = অনিচ্ছুক।
+occult|OCCULT ≈ "অকাল্ট" → গুপ্তবিদ্যা।
+pliable|PLY (বাঁকা, plywood) → নমনীয়।
+punitive|PUNISH → শাস্তিমূলক।
+resignation|RESIGN → হাল ছেড়ে মেনে নেওয়া।
+sophomoric|sopho (জ্ঞানী) + moros (বোকা) → জ্ঞানী ভাব দেখানো বোকা = অপরিপক্ব।
+tepid|TEPID ≈ "টেপের পানি" → কুসুম গরম; উৎসাহহীন।
+voluptuous|VOLUPT (আনন্দ) → ইন্দ্রিয়সুখকর।
+affront|af + FRONT → মুখের সামনে অপমান।
+armament|ARM (অস্ত্র) → যুদ্ধাস্ত্র।
+begrudge|be + GRUDGE (ঈর্ষা) → ঈর্ষা করা।
+captivate|CAPTIVE করে ফেলা → মুগ্ধ করা।
+compunction|com + PUNCT (খোঁচা) → বিবেকের খোঁচা = অনুশোচনা।
+coterie|COTERIE ≈ "cottage" আড্ডা → ঘনিষ্ঠ দল।
+deplore|de + PLORE (কাঁদা) → দুঃখ প্রকাশ, নিন্দা।
+divulge|di + VULG (জনগণ) → জনসমক্ষে ফাঁস।
+entity|ENTITY ≈ "identity" → সত্তা।
+fickle|FICKLE ≈ "ফিকে" → মন ফিকে হয়ে বদলায় = চঞ্চলমতি।
+heinous|HEINOUS ≈ "হায় নাশ!" → জঘন্য।
+ingratiate|in + GRATIA (সন্তুষ্টি) → তোষামোদ করে প্রিয় হওয়া।
+lobby|হোটেলের LOBBY-তে নেতাদের ধরা → তদবির করা।
+odious|ODIOUS ≈ "odour" → দুর্গন্ধের মতো ঘৃণ্য।
+plight|PLIGHT ≈ "plight of flight" → দুর্দশা; রোহিঙ্গাদের দুর্দশা।
+purblind|PUR + BLIND → প্রায় অন্ধ; অবুঝ।
+resplendent|re + SPLENDID → ঝলমলে।
+sordid|SORDID ≈ "সড়া" (পচা) → নোংরা, জঘন্য।
+thorny|THORN (কাঁটা) → কণ্টকাকীর্ণ, জটিল।
+voracious|VORA (গেলা, carnivore) → রাক্ষুসে ক্ষুধা।
+aftermath|AFTER + math → অঙ্কের পরের ফল = পরিণাম।
+armistice|ARM + STICE (থামা) → অস্ত্র থামানো = যুদ্ধবিরতি।
+behest|BE + HEST ≈ "হুকুম" → আদেশ।
+carcinogenic|CARCINO (ক্যান্সার) + gen → ক্যান্সার সৃষ্টিকারী।
+concave|CON + CAVE (গুহা) → গুহার মতো ভেতরে বাঁকা।
+cower|COW-er → গরুর মতো ভয়ে গুটিসুটি।
+deploy|de + PLOY (ছড়িয়ে দেওয়া) → সৈন্য মোতায়েন।
+document|DOCUMENT → লিখিত প্রমাণ দিয়ে সমর্থন।
+entreat|en + TREAT (অনুনয়) → মিনতি করা।
+figment|FIG (fiction) → মনগড়া জিনিস।
+herald|HERALD ≈ "হরকরা" → রাজার ঘোষক।
+inimical|in + IMICAL (amicable, বন্ধুসুলভ) → বৈরী।
+lout|LOUT ≈ "লাটসাহেব" → গোঁয়ার লোক।
+odyssey|ODYSSEY = হোমারের মহাকাব্যে ওডিসিউসের দীর্ঘ যাত্রা।
+plunder|PLUNDER ≈ "পালানো আর লুট" → লুণ্ঠন।
+puritanical|PURE → অতিরিক্ত শুচিবায়ু, কঠোর নৈতিক।
+resurrection|re + SURRECT (উঠা, insurrection) → পুনরুত্থান।
+sovereign|SOVEREIGN ≈ "সার্বভৌম" → সর্বোচ্চ শাসক।
+threshold|THRESH + HOLD → দরজার চৌকাঠ; সূচনা।
+waft|WAFT ≈ "wave" → ভেসে আসা ঘ্রাণ।
+aggrandize|ag + GRAND → বড় করে দেখানো।
+arraign|ar + RAIGN (reason) → কাঠগড়ায় তোলা।
+bemoan|be + MOAN (কাতরানো) → বিলাপ করা।
+cardinal|CARDINAL (প্রধান পাদ্রি) → প্রধান, মূল।
+concede|con + CEDE (ছেড়ে দেওয়া) → মেনে নেওয়া।
+crass|CRASS ≈ "crude + ass" → স্থূল, অমার্জিত।
+depose|de + POSE (রাখা) → পদ থেকে নামিয়ে দেওয়া।
+doldrums|DOLDRUMS = বাতাসহীন সাগরে আটকে থাকা জাহাজ → মনমরা অবস্থা।
+entrepreneur|ENTER + PRENEUR (নেওয়া) → ঝুঁকি নিয়ে ব্যবসায় নামা।
+fiscal|FISC (রাজকোষ) → আর্থিক; fiscal year।
+hoary|HOAR (তুষার) → পাকা চুলের মতো সাদা।
+inimitable|in + IMITATE → অনুকরণ অসম্ভব।
+ludicrous|LUDI (খেলা) → হাস্যকর।
+olfactory|OLFACT (গন্ধ) → ঘ্রাণসংক্রান্ত।
+pluralism|PLURAL → বহুত্ববাদ।
+quaint|QUAINT ≈ "কেইন্ট" → মজার পুরোনো আমলের।
+retort|re + TORT (মোচড়) → মুখের উপর জবাব।
+spate|SPATE ≈ "spit" → হঠাৎ বন্যা, স্রোত।
+throttle|THROAT → গলা টিপে ধরা।
+waive|WAIVE ≈ "wave" → হাত নেড়ে অধিকার ছেড়ে দেওয়া।
+aggrieve|ag + GRIEVE → কষ্ট দেওয়া, ক্ষুব্ধ করা।
+arrant|ARRANT ≈ "errant" → ডাহা, পাক্কা; arrant fool।
+benediction|bene (ভালো) + dict (বলা) → আশীর্বাদ।
+careen|CAREEN ≈ "car" → গাড়ি এদিক-ওদিক টলে দৌড়ায়।
+concentric|con + CENTER → একই কেন্দ্রবিশিষ্ট।
+craven|CRAVEN ≈ "crow" → কাকের মতো ভীতু।
+depredate|de + PREDATOR → লুণ্ঠন করা।
+dolt|DOLT ≈ "dull" → বোকা।
+enumerate|e + NUMBER → এক এক করে গোনা।
+fledgling|FLEDGE (পালক) → নতুন পালক গজানো পাখির ছানা।
+homage|HOMAGE ≈ "হোমেজ" → শ্রদ্ধাঞ্জলি।
+innuendo|in + NUENDO (ইঙ্গিত) → কটাক্ষ।
+lyrical|LYRICS → গানের মতো মধুর।
+oligarchy|oligo (অল্প) + archy (শাসন) → গুটিকয়েকের শাসন।
+porous|PORE (লোমকূপ) → ছিদ্রযুক্ত।
+quandary|QUANDARY ≈ "কোনদিকে আরি?" → দ্বিধা।
+retrospect|retro (পেছনে) + spect (দেখা) → পেছনে ফিরে দেখা।
+specious|SPECIOUS ≈ "special" দেখায় → বাহ্যিকভাবে সঠিক কিন্তু ফাঁপা।
+thwart|THWART ≈ "থোড়ো" → কাজ পণ্ড করা।
+wake|WAKE = জেগে থাকা → মৃতদেহের পাশে রাত জাগা।
+aghast|a + GHAST (ghost) → ভূত দেখার মতো আতঙ্কিত।
+arrears|ar + REAR (পেছনে) → পেমেন্টে পিছিয়ে = বকেয়া।
+benighted|be + NIGHT → রাতের অন্ধকারে থাকা = অজ্ঞ।
+cartography|CARTA (মানচিত্র, chart) + graphy → মানচিত্র অঙ্কন।
+concert|CONCERT-এ সবাই একসাথে বাজায় → সম্মিলিত প্রচেষ্টা; in concert।
+crescendo|CRESC (বাড়া, crescent) → সুর ধীরে ধীরে চড়া।
+derelict|de + RELICT (relinquish, ছেড়ে দেওয়া) → পরিত্যক্ত; দায়িত্বে অবহেলা।
+dotage|DOTE (বোকা) + age → বার্ধক্যের ভীমরতি।
+envision|en + VISION → মনশ্চক্ষে দেখা।
+flippant|FLIP → উল্টোপাল্টা চটুল কথা।
+hubris|HUBRIS ≈ "হুবহু রাজা" ভাবা → দম্ভ।
+inquisition|INQUIRE → কঠোর জিজ্ঞাসাবাদ।
+malapropism|mal (ভুল) + apropos (যথাযথ) → ভুল শব্দের মজার ব্যবহার; "pineapple of perfection"।
+ominous|OMEN → অশুভ লক্ষণযুক্ত।
+posterity|POST (পরে) → ভবিষ্যৎ প্রজন্ম।
+quasi|QUASI ≈ "কাছাকাছি" → প্রায়, আধা-; quasi-government।
+revamp|re + VAMP (জুতার উপরিভাগ) → নতুন করে সাজানো।
+specter|SPECTER ≈ "spectacle" → ভৌতিক দৃশ্য, ভূত।
+timorous|TIMID → ভীরু।
+wane|WANE ≈ "wane moon" → চাঁদ ক্ষয়ে যাওয়া, কমে যাওয়া।
+alchemy|al + CHEMY (chemistry) → সীসাকে সোনা বানানোর জাদু।
+arsenal|ARSENAL ফুটবল ক্লাবের লোগোতে কামান → অস্ত্রাগার।
+bestow|be + STOW (রাখা) → উপহার হিসেবে হাতে রাখা = প্রদান।
+cascade|CASCADE ≈ "ক্যাসকেড" → ধাপে ধাপে ঝরনা।
+concoct|con + COCT (রান্না, cook) → মিশিয়ে বানানো; গল্প ফাঁদা।
+crestfallen|CREST (মোরগের ঝুঁটি) + fallen → ঝুঁটি নামানো মোরগ = হতাশ।
+desist|de + SIST (দাঁড়ানো) → থেমে যাওয়া।
+dour|DOUR ≈ "দূর!" → গম্ভীর, কঠোর মুখ।
+epicure|EPIC + CURE → মহাকাব্যিক রুচির ভোজনরসিক।
+florid|FLOR (ফুল) → লালচে মুখ; অলংকারবহুল।
+hypocrisy|HYPO (নিচে) + crisy (ভান) → মুখোশের নিচে ভণ্ডামি।
+insouciant|in + SOUCI (চিন্তা) → নিশ্চিন্ত, উদাসীন।
+mania|MANIA → উন্মাদনা; cricket mania।
+omniscient|omni (সব) + scient (জানা, science) → সর্বজ্ঞ।
+posthumous|POST (পরে) + HUMUS (মাটি) → কবরে যাওয়ার পরে = মরণোত্তর।
+quay|QUAY উচ্চারণ "কি" → জাহাজঘাট; সদরঘাট।
+revel|REVEL ≈ "ravel/rave" → আনন্দ-ফুর্তি।
+spectrum|SPECTRUM → রংধনুর পরিসর।
+titillate|TITILLATE ≈ "তিতিল" (কাতুকুতু) → উত্তেজিত করা।
+warrant|WARRANT → গ্রেফতারি পরোয়ানা; ন্যায্যতা প্রমাণ।
+alienate|ALIEN (পর) → পর করে দেওয়া।
+articulate|ARTICLE-এর মতো স্পষ্ট → পরিষ্কার উচ্চারণ।
+bilious|BILE (পিত্ত) → পিত্তের মতো তিক্ত মেজাজ।
+cataclysm|cata (নিচে) + clysm (ধোয়া) → মহাপ্লাবন, মহাবিপর্যয়।
+concomitant|con + COMIT (সঙ্গী, committee) → সহগামী।
+crevice|CREVICE ≈ "crack" → সরু ফাটল।
+devout|DEVOTE → ধর্মপ্রাণ।
+downcast|DOWN + cast → চোখ নিচে = বিষণ্ণ।
+epilogue|epi (পরে) + logue (কথা) → উপসংহার।
+fodder|FODDER ≈ "food" → গবাদি পশুর খাবার।
+imbue|im + BUE (ডুবানো) → রঙে ডুবিয়ে ভরিয়ে দেওয়া।
+insufferable|in + SUFFER → সহ্যের অতীত।
+marginal|MARGIN → প্রান্তিক, সামান্য।
+opprobrious|op + PROBRUM (লজ্জা) → কলঙ্কজনক।
+posture|POSTURE → ভঙ্গি, লোকদেখানো ভান।
+quell|QUELL ≈ "kill" → দমন করা।
+revile|re + VILE (জঘন্য) → গালিগালাজ।
+spurn|SPURN ≈ "spur" (লাথি) → লাথি মেরে প্রত্যাখ্যান।
+titular|TITLE → নামমাত্র।
+wary|WARY ≈ "worry" → সতর্ক।
+allegiance|ALLEGIANCE ≈ "ally" → আনুগত্য।
+artisan|ART → কারিগর, শিল্পী।
+bivouac|BIVOUAC ≈ "বিভো-আক" → খোলা আকাশের নিচে অস্থায়ী শিবির।
+cavalier|CAVALRY (অশ্বারোহী) → ঘোড়ায় চড়া উদ্ধত লোক।
+confederate|con + FEDER (জোট, federal) → মিত্র।
+cringe|CRINGE ≈ "ক্রিং" → ভয়ে বা লজ্জায় গুটিয়ে যাওয়া।
+diatribe|dia + TRIBE → গোত্রের বিরুদ্ধে তীব্র বাক্যবাণ।
+downplay|DOWN + PLAY → গুরুত্ব কমিয়ে দেখানো।
+epoch|EPOCH ≈ "ইপক" → যুগ।
+folly|FOLLY ≈ "fool" → বোকামি।
+impasse|im (না) + PASS → যাওয়ার পথ নেই = অচলাবস্থা।
+insuperable|in + SUPER (ওপরে) → যার উপরে ওঠা যায় না = দুর্লঙ্ঘ্য।
+materialistic|MATERIAL → বস্তুবাদী, টাকাপয়সামুখী।
+ordinance|ORDER → অধ্যাদেশ।
+prattle|PRATTLE ≈ "prate/chatter" → বকবক।
+query|QUERY → প্রশ্ন; SQL query।
+revulsion|re + VULS (টানা, convulsion) → ঘৃণায় সরে আসা।
+stalwart|STAL (stall) + WART → খুঁটির মতো মজবুত; অনুগত।
+toil|TOIL ≈ "তেল" ঝরানো পরিশ্রম → কঠোর খাটুনি।
+wizened|WIZARD-এর মতো কুঁচকানো → শুকিয়ে কুঁচকে যাওয়া।
+allegory|ALLEGORY ≈ "all-gory" কাহিনি → রূপক কাহিনি; Animal Farm।
+ascertain|as + CERTAIN → নিশ্চিত হওয়া।
+blanch|BLANCH ≈ "blank" (সাদা) → ফ্যাকাশে হয়ে যাওয়া।
+cavil|CAVIL ≈ "কেভিল" → খুঁটিনাটি নিয়ে খুঁতখুঁতে আপত্তি।
+confer|con + FER (বহন) → আলোচনা করা; conference।
+critique|CRITIC → সমালোচনা।
+dichotomy|di (দুই) + tomy (কাটা) → দুই ভাগে ভাগ।
+draconian|DRACO = এথেন্সের কঠোর আইনপ্রণেতা → অত্যন্ত কঠোর।
+equestrian|EQUUS (ঘোড়া) → অশ্বারোহণ সংক্রান্ত।
+foray|FORAY ≈ "for a raid" → হঠাৎ হানা।
+impeach|im + PEACH ≈ "পাকড়াও" → অভিশংসন।
+insurrection|in + SURRECT (ওঠা) → বিদ্রোহ।
+mawkish|MAWKISH ≈ "মাখো মাখো" আবেগ → ন্যাকা আবেগ।
+oscillate|OSCILLATOR → দোলা, পেন্ডুলামের মতো।
+precarious|PRECARIOUS ≈ "pray-carious" → প্রার্থনা করতে হয় এমন নড়বড়ে।
+queue|QUEUE = লাইন → বাসের লাইন।
+rhapsodize|RHAPSODY (উচ্ছ্বসিত সংগীত) → উচ্ছ্বসিত প্রশংসা।
+stark|STARK ≈ "start" → একদম, পুরোপুরি; stark naked।
+toxic|TOXIN → বিষাক্ত।
+woe|WOE ≈ "উফ" → দুঃখ।
+allot|al + LOT → লটারি করে ভাগ দেওয়া।
+ascribe|as + SCRIBE (লেখা) → কারও নামে লিখে দেওয়া।
+bland|BLAND ≈ "blank" স্বাদ → পানসে।
+chaff|CHAFF ≈ "ছাপ" (তুষ) → ধানের তুষ, অসার।
+confidant|CONFIDE (গোপন কথা বলা) → বিশ্বস্ত বন্ধু।
+crux|CRUX ≈ cross (ক্রস) → মূল বিন্দু।
+diffuse|dif + FUSE (ঢালা) → ছড়িয়ে দেওয়া।
+droll|DROLL ≈ "doll" (পুতুল) → পুতুলের মতো মজার।
+estimable|ESTEEM → শ্রদ্ধার যোগ্য।
+forebode|fore (আগে) + BODE (ইঙ্গিত) → অশুভ সংকেত।
+impecunious|im + PECUNIA (টাকা) → কপর্দকহীন।
+integral|INTEGER (পূর্ণ) → অবিচ্ছেদ্য অংশ।
+meander|MEANDER নদী (তুরস্কের) → এঁকেবেঁকে চলা।
+osmosis|OSMOSIS (অভিস্রবণ) → ধীরে ধীরে শোষণ।
+precocious|pre + COC (রান্না) → আগেভাগে রান্না হয়ে যাওয়া = ইঁচড়েপাকা।
+quiescent|QUIET → নিশ্চল।
+ribald|RIBALD ≈ "রিবল্ড" → অশ্লীল, স্থূল রসিকতা।
+stint|STINT ≈ "stingy" → কৃপণতা করা।
+transfix|trans + FIX → স্থির করে দেওয়া, হতবাক।
+wrath|WRATH ≈ "রাগ" → প্রচণ্ড ক্রোধ।
+altercation|ALTER (অন্য) → দুজনের অন্য মত = তর্কাতর্কি।
+askance|ASKANCE ≈ "ask" সন্দেহে → বাঁকা চোখে।
+blandishment|BLAND (মিঠে) → মিঠে কথা, চাটুকারিতা।
+chameleon|গিরগিটি রং বদলায় → সুবিধাবাদী।
+configuration|con + FIGURE → বিন্যাস; computer config।
+cuisine|CUISINE ≈ "kitchen" → রান্নার ধরন।
+dilapidated|di + LAPID (পাথর) → পাথর খসে পড়া = জীর্ণ।
+dross|DROSS ≈ "dust" → গাদ, অসার।
+estrange|e + STRANGE → অচেনা করে দেওয়া।
+foreclose|fore + CLOSE → আগেভাগে বন্ধক বাজেয়াপ্ত।
+impede|im + PED (পা) → পায়ে বেড়ি দেওয়া = বাধা।
+interim|INTERIM ≈ "অন্তর্বর্তী" → অন্তর্বর্তীকালীন সরকার।
+medium|MEDIUM → মাধ্যম; social media।
+ostracize|OSTRAKON (গ্রিক মাটির টুকরা ভোট) → একঘরে করা।
+predecessor|pre + DECESS (চলে যাওয়া) → পূর্বসূরি।
+quintessential|QUINT (পঞ্চম) + ESSENCE → পঞ্চম মৌলিক উপাদান = সারাংশ, আদর্শ দৃষ্টান্ত।
+rife|RIFE ≈ "rife with = ভরপুর" → ব্যাপক।
+stipend|STIPEND ≈ "spend" → বৃত্তি, ভাতা।
+trauma|TRAUMA → আঘাত, মানসিক ক্ষত।
+zeitgeist|zeit (সময়) + geist (আত্মা) → যুগের চেতনা।
+amass|a + MASS → স্তূপ করা।
+aspersion|as + SPERSE (ছিটানো) → কাদা ছোড়া = অপবাদ।
+bliss|BLISS ≈ "blessed" → পরম সুখ।
+champion|CHAMPION → পক্ষ নিয়ে লড়া।
+conflagration|con + FLAGRA (আগুন, flame) → ভয়াবহ অগ্নিকাণ্ড।
+cull|CULL ≈ "collect" → বাছাই করা।
+dilate|DILATE → চোখের মণি প্রসারিত হওয়া।
+duress|DURESS ≈ "dure (কঠিন)" → জোর-জবরদস্তি।
+ethics|ETHICS → নীতিশাস্ত্র।
+forensic|FORUM (রোমের আদালত) → আদালত সংক্রান্ত; forensic lab।
+impending|im + PEND (ঝোলা) → মাথার উপর ঝুলছে = আসন্ন।
+interloper|inter + LOPER (দৌড়ানো) → মাঝখানে দৌড়ে ঢুকে পড়া অনুপ্রবেশকারী।
+melancholy|melan (কালো) + choly (পিত্ত) → বিষণ্ণতা।
+oust|OUST ≈ "out" → বের করে দেওয়া।
+predicament|PREDICAMENT ≈ "প্রেডিক্ট করা যায়নি" → বিপদ।
+quizzical|QUIZ → প্রশ্নভরা, কৌতুকপূর্ণ দৃষ্টি।
+rivet|RIVET (পেরেক) → মনোযোগ পেরেকের মতো আটকে রাখা।
+stolid|STOLID ≈ "solid" → পাথরের মতো আবেগহীন।
+travesty|trans + VEST (পোশাক) → উল্টো পোশাক = বিদ্রূপাত্মক নকল।
+zenith|ZENITH → মাথার উপর সূর্য, শীর্ষবিন্দু।
+annuity|ANNUAL → বার্ষিক ভাতা।
+brink|BRINK ≈ "brim" (কিনারা) → কিনারা, শেষপ্রান্ত।
+copious|COPY করলে বেড়ে যায় → প্রচুর।
+doleful|DOLE (দুঃখ) + ful → দুঃখভরা।
+forestall|fore + STALL (থামানো) → আগেভাগে ঠেকানো।
+invoke|in + VOKE (ডাকা) → আহ্বান করা।
+peregrination|PEREGRINE falcon (ভ্রাম্যমাণ বাজ) → ভ্রমণ।
+repugnant|re + PUGN (লড়া, pugnacious) → বিরক্তিকর, ঘৃণ্য।
+tortuous|TORTOISE-এর আঁকাবাঁকা পথ → আঁকাবাঁকা।

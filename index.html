@@ -60,6 +60,15 @@ h1{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:6px 0 8px;font-weight:7
 .lab{color:var(--mute);font-size:13px;margin-right:2px;align-self:center}
 .ex{font-style:italic;color:light-dark(#2c5a43,#a8cdb6);margin-top:4px}
 .ex b{font-weight:700}
+.pic{margin:0 0 10px;position:relative}
+.pic img,.pic .tile{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:8px;background:var(--goldsoft)}
+.pic .tile{display:grid;place-items:center;font-size:64px;line-height:1}
+.pic .emo{position:absolute;left:8px;top:8px;width:40px;height:40px;display:grid;place-items:center;font-size:22px;border-radius:50%;background:var(--card);box-shadow:0 1px 4px #0004}
+.pic figcaption{font-size:11px;color:var(--mute);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}
+.pic figcaption a{color:inherit;text-decoration:none}.pic figcaption a:hover{text-decoration:underline}
+.pic.sm{width:min(100%,320px);margin:0 auto 10px}.pic.sm .tile{font-size:52px}
+.mn{margin:8px 0 4px;padding:7px 10px;border-radius:8px;background:light-dark(#fff6dc,#2b2410);border-left:3px solid var(--gold);font-size:15px;text-align:left}
+.mn::before{content:"💡 মনে রাখার কৌশল: ";font-weight:700;color:light-dark(#8a6400,#e8c56a);font-size:13px}
 .flash{max-width:560px;margin:0 auto;text-align:center}
 .fcard{border:1px solid var(--line);border-radius:16px;min-height:280px;padding:26px;display:grid;place-items:center;background:linear-gradient(var(--card),var(--card)) padding-box;cursor:pointer;width:100%;color:var(--ink)}
 .fcard .w{font:700 34px/1.2 "Noto Serif",Georgia,serif;color:light-dark(var(--green),#b9e4c9)}
@@ -219,6 +228,14 @@ const bnD=s=>String(s).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 const bnMonths=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
 const ord=n=>['১ম','২য়','৩য়'][n-1]||bnD(n)+'তম';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let IM={}, MN={}; // IM: word -> {e:emoji, f:file, a:author, l:license, s:source}; MN: word -> memory trick
+const mn=x=>MN[x.word]?`<div class="mn">${esc(MN[x.word])}</div>`:'';
+function pic(x,cls='',link=true){
+  const m=IM[x.word];if(!m)return'';
+  if(!m.f)return `<figure class="pic ${cls}"><div class="tile" aria-hidden="true">${m.e}</div></figure>`;
+  const cr=`📷 ${esc(m.a)} · ${esc(m.l)}`;
+  return `<figure class="pic ${cls}"><img src="${esc(m.f)}" alt="Picture for ${esc(x.word)}" loading="lazy" decoding="async" width="480" height="320"><span class="emo" aria-hidden="true">${m.e}</span><figcaption>${link?`<a href="${esc(m.s)}" target="_blank" rel="noopener">${cr}</a>`:cr}</figcaption></figure>`;
+}
 const $=id=>document.getElementById(id);
 const LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -265,9 +282,9 @@ function study(){
   $('ptitle').innerHTML=`Group ${g} <small>· ${bnD(ws.length)}টি শব্দ</small>`;
   $('mAll').classList.toggle('on',mode==='all');$('mFlash').classList.toggle('on',mode==='flash');
   $('grid').classList.toggle('hide',mode!=='all');$('flash').classList.toggle('hide',mode!=='flash');
-  $('grid').innerHTML=ws.map((x,i)=>`<article class="card">
+  $('grid').innerHTML=ws.map((x,i)=>`<article class="card">${pic(x)}
     <div class="hw"><span class="n">${bnD(i+1)}</span><span class="w">${esc(x.word)}</span><span class="p">${esc(x.pron)}</span></div>
-    <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>
+    <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}
     <div class="syn"><span class="lab">Syn:</span>${x.syn.split(',').map(s=>`<span class="chip">${esc(s.trim())}</span>`).join('')}
     ${x.ant?`<span class="lab">&nbsp;Ant:</span><span class="chip a">${esc(x.ant)}</span>`:''}</div>
     <div class="ex">${markEx(x.ex,x.word)}</div></article>`).join('');
@@ -279,7 +296,7 @@ function study(){
 }
 function fcard(){
   const ws=groups[groupsOfDay(day)[gi]];fi=Math.max(0,Math.min(fi,ws.length-1));const x=ws[fi];
-  $('fcard').innerHTML=flip?`<div><div class="w" style="font-size:24px">${esc(x.word)}</div><p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p><p class="syn" style="justify-content:center"><span class="lab">Syn:</span> ${esc(x.syn)}${x.ant?' &nbsp;·&nbsp; <span class="lab">Ant:</span> '+esc(x.ant):''}</p><p class="ex">${markEx(x.ex,x.word)}</p></div>`
+  $('fcard').innerHTML=flip?`<div>${pic(x,'sm',false)}<div class="w" style="font-size:24px">${esc(x.word)}</div><p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}<p class="syn" style="justify-content:center"><span class="lab">Syn:</span> ${esc(x.syn)}${x.ant?' &nbsp;·&nbsp; <span class="lab">Ant:</span> '+esc(x.ant):''}</p><p class="ex">${markEx(x.ex,x.word)}</p></div>`
     :`<div><div class="w">${esc(x.word)}</div><p class="p" style="color:var(--gold)">${esc(x.pron)}</p><p class="note">অর্থ দেখতে চাপ দাও</p></div>`;
   $('fpos').textContent=bnD(fi+1)+' / '+bnD(ws.length);
 }
@@ -452,7 +469,7 @@ function face(x,back){
   const f=opt.front==='bn'?`<div class="bnq">${esc(x.bn)}</div>`:`<div class="w">${esc(x.word)}</div><div style="color:var(--gold);font-style:italic">${esc(x.pron)}</div>`;
   if(!back)return f;
   const head=opt.front==='bn'?`<div class="bnq">${esc(x.bn)}</div><hr><div class="w">${esc(x.word)}</div><div style="color:var(--gold);font-style:italic">${esc(x.pron)}</div>`:f+'<hr><div class="bnq" style="font-size:20px">'+esc(x.bn)+'</div>';
-  return head+`<p class="en" style="margin:4px 0">${esc(x.en)}</p><div class="syn" style="justify-content:center"><span class="lab">Syn:</span>${x.syn.split(',').map(t=>`<span class="chip">${esc(t.trim())}</span>`).join('')}${x.ant?`<span class="lab">&nbsp;Ant:</span><span class="chip a">${esc(x.ant)}</span>`:''}</div><div class="ex">${markEx(x.ex,x.word)}</div><small style="color:var(--mute)">Group ${x.g}</small>`;
+  return pic(x,'sm')+head+`<p class="en" style="margin:4px 0">${esc(x.en)}</p><div class="syn" style="justify-content:center"><span class="lab">Syn:</span>${x.syn.split(',').map(t=>`<span class="chip">${esc(t.trim())}</span>`).join('')}${x.ant?`<span class="lab">&nbsp;Ant:</span><span class="chip a">${esc(x.ant)}</span>`:''}</div><div class="ex">${markEx(x.ex,x.word)}</div>${mn(x)}<small style="color:var(--mute)">Group ${x.g}</small>`;
 }
 function next(){
   const s=sess;s.cur=pick();s.shown=false;counts();
@@ -508,8 +525,8 @@ document.addEventListener('keydown',ev=>{
 });
 
 header();route();
-Promise.all([fetch('words.json').then(r=>r.json()),fetch('stories.json').then(r=>r.json()).catch(()=>({}))]).then(([rows,st])=>{
-  ST=st;
+Promise.all([fetch('words.json').then(r=>r.json()),fetch('stories.json').then(r=>r.json()).catch(()=>({})),fetch('images.json').then(r=>r.json()).catch(()=>({})),fetch('mnemonics.json').then(r=>r.json()).catch(()=>({}))]).then(([rows,st,im,mns])=>{
+  ST=st;IM=im;MN=mns;
   W=rows.map(([g,word,pron,en,bn,ex,syn,ant])=>({g,word,pron,en,bn,ex,syn,ant}));
   for(const x of W)(groups[x.g]=groups[x.g]||[]).push(x);
   tabs();plan();route();
