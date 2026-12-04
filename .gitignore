@@ -6,3 +6,6 @@ Thumbs.db
 # kept locally only
 data/
 tools/
+words.json
+stories.json
+mnemonics.json
