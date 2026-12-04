@@ -15,18 +15,9 @@ A daily vocabulary website for IBA MBA admission prep. It has 829 words from *Wo
 | `index.html` | The whole website (HTML, CSS and JS in one file) |
 | `words.json` | Word data the site loads: `[group, word, pronunciation, english, bangla, example, synonyms, antonym]` |
 | `stories.json` | One story per group; `[[word]]` marks the bold words |
-| `mnemonics.json` | A memory trick for every word (sound-alikes, roots, Bangla/English); source in `data/mnemonics.txt` as `word|trick` |
+| `mnemonics.json` | A memory trick for every word (sound-alikes, roots, Bangla/English) |
 | `images.json` | One photo or emoji per word, with the photographer and source link |
 | `images/` | Word photos (480×320 WebP) from [Pixabay](https://pixabay.com), free under the Pixabay Content License |
-| `data/` | Master spreadsheet, full word data and story source |
-| `tools/` | Scripts used to extract the PDF and check the stories |
-
-## Word pictures
-Each word card shows a Pixabay photo (SafeSearch on) with its credit, or an emoji for abstract words.
-- `tools/image_queries.txt` holds `word|search phrase|emoji` for every word. An empty search phrase means emoji only.
-- Get a free API key at https://pixabay.com/api/docs/ and put it in the `PIXABAY_KEY` environment variable. Never commit the key.
-- `python tools/fetch_images.py` downloads any missing photos and rebuilds `images.json`.
-- To replace a bad photo, optionally change its search phrase, then run `python tools/fetch_images.py --redo word1,word2`.
 
 ## Settings
 At the top of the script in `index.html`:

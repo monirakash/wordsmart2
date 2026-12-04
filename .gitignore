@@ -2,3 +2,7 @@
 *.pyc
 .DS_Store
 Thumbs.db
+
+# kept locally only
+data/
+tools/
