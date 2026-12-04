@@ -12,7 +12,8 @@ A daily vocabulary website for IBA MBA admission prep. It has 829 words from *Wo
 ## Files
 | File | What it is |
 | --- | --- |
-| `index.html` | The whole website: HTML, CSS, JS, and the words, stories and memory tricks embedded as JSON |
+| `index.html` | The whole website: HTML, CSS, JS, and the words, stories, memory tricks and picture list embedded as JSON |
+| `images/` | Word photos (480×320 WebP) from [Pixabay](https://pixabay.com), free under the Pixabay Content License; abstract words show an emoji instead |
 
 ## Settings
 At the top of the script in `index.html`:
