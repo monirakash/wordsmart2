@@ -2,6 +2,9 @@
 
 A daily vocabulary website for IBA MBA admission prep. It has 829 words from *Word Smart II* in 42 groups of 20, in A–Z order.
 
+## GregMat section
+A second tab, **GregMat ভোকাব** (`#gregmat`), has the 957 words of the GregMat vocabulary list in 32 groups. It works like Word Smart II: one group a day for 32 days from 12 Dec 2026, word cards with Bangla meaning and a memory trick, a story per group, a 20-question exam, and its own day plan. The Anki practice tab offers groups from both lists.
+
 ## Features
 - **21-day plan**: 2 groups a day, starting 4 Dec 2026. By default today and the previous 3 days are open; a switch opens every day.
 - **Word cards**: pronunciation, English meaning, Bangla meaning, synonyms, antonym and an example sentence.
@@ -16,9 +19,11 @@ A daily vocabulary website for IBA MBA admission prep. It has 829 words from *Wo
 | `images/` | Word photos (480×320 WebP) from [Pixabay](https://pixabay.com), free under the Pixabay Content License; abstract words show an emoji instead |
 
 ## Settings
-At the top of the script in `index.html`:
-- `START`: course start date (the month is 0-based, so `[2026,11,4]` means 4 Dec 2026)
-- `OPEN_PREV`: how many past days stay open
+At the top of the script in `index.html`, each list in `BOOKS` has:
+- `start`: course start date (the month is 0-based, so `[2026,11,4]` means 4 Dec 2026)
+- `days` and `per`: number of days and groups per day
+
+`OPEN_PREV` sets how many past days stay open.
 
 ## Run locally
 Everything is in `index.html`, so you can open it directly in a browser, or serve the folder:
