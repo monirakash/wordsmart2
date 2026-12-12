@@ -3,7 +3,7 @@
 A daily vocabulary website for IBA MBA admission prep. It has 829 words from *Word Smart II* in 42 groups of 20, in A–Z order.
 
 ## Word Smart I section
-The **Word Smart I** tab (`#wordsmart1`) has the 841 words of *Word Smart* (book 1). Its 86 chapters are joined into 42 groups of 14–26 words, A–Z within each group: 2 groups a day for 21 days from 12 Dec 2026. Each word has pronunciation, English and Bangla meaning, a memory trick, synonyms, an antonym, an example and a photo or emoji, and every group has a story and a 20-question exam.
+The **Word Smart I** tab (`#wordsmart1`) has the 841 words of *Word Smart* (book 1). They are in 42 groups of 20–21 words, and like Word Smart II every group runs from A to Z: 2 groups a day for 21 days from 12 Dec 2026. Each word has pronunciation, English and Bangla meaning, a memory trick, synonyms, an antonym, an example and a photo or emoji, and every group has a story and a 20-question exam.
 
 ## GregMat section
 The **GregMat ভোকাব** tab (`#gregmat`) has the 960 words of the GregMat vocabulary list in 32 groups. It works the same way: one group a day for 32 days from 12 Dec 2026.
