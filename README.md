@@ -8,10 +8,15 @@ The **Word Smart I** tab (`#wordsmart1`) has the 841 words of *Word Smart* (book
 ## IBA Hit Parade section
 The **IBA Hit Parade** tab (`#hitparade`) has the 800 high-frequency words of *The IBA Vocabulary Hit Parade*. They are in 40 groups of 20 words, and every group runs from A to Z, like Word Smart I and II: 2 groups a day for 20 days from 14 Dec 2026. Each word has the same study material as the other lists, and every group has its own story and a 20-question exam.
 
+## All Words section
+The **সব শব্দ একসাথে** tab (`#allwords`) puts the 2,480 unique words of all four lists into one list: 124 groups of 20, every group running A to Z, 2 groups a day for 62 days from 15 Dec 2026. A word that appears in several lists is shown once, with the study material it already has, and every group has its own story and exam.
+
 ## GregMat section
 The **GregMat ভোকাব** tab (`#gregmat`) has the 960 words of the GregMat vocabulary list in 32 groups. It works the same way: one group a day for 32 days from 12 Dec 2026.
 
-The Anki practice tab offers groups from all three lists.
+The Anki practice tab offers groups from every list, plus a deck of the words you got wrong.
+
+Every list has a day picker at the top (any day can be opened), a "read" button on each word and group, and a coach box that tracks your reading progress and mistakes and suggests what to study next. Progress is saved in the browser.
 
 ## Features
 - **21-day plan**: 2 groups a day, starting 4 Dec 2026. By default today and the previous 3 days are open; a switch opens every day.
