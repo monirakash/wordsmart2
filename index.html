@@ -56,6 +56,18 @@ h1{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:6px 0 8px;font-weight:7
 .bn{color:var(--ink);margin:0 0 6px;font-size:17px;font-weight:500}.bn::before{content:"▸ ";color:var(--mute);font-size:12px}
 .syn{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0;font-size:14px}
 .chip{background:var(--goldsoft);border-radius:999px;padding:1px 10px}
+.rd{margin-left:auto;border:1.5px solid var(--line);background:transparent;color:var(--mute);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600;min-height:32px}
+.rd.on{background:#2e9e6b;border-color:#2e9e6b;color:#fff}
+.card.read{border-left-color:#2e9e6b!important}.card.read .hw .w::after{content:" ✓";color:#2e9e6b;font-size:18px}
+.missb{background:light-dark(#fde6e0,#3a1d17);color:light-dark(#b23a22,#ff9a80);border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700}
+.coach{display:grid;gap:10px}
+.coach .bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden}.coach .bar i{display:block;height:100%;background:#2e9e6b}
+.coach .row2{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.coach .sg{display:flex;gap:8px;align-items:flex-start;background:light-dark(#fff7e8,#2a2416);border-radius:10px;padding:8px 12px}
+.coach .sg button,.coach .mw{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:2px 10px;font-weight:600;min-height:30px}
+.coach .mw small{color:light-dark(#b23a22,#ff9a80);margin-left:4px}
+.coach .go{background:var(--gold);color:#fff;border:0;border-radius:10px;padding:8px 14px;font-weight:700;min-height:40px}
+.tab .rc,.tab.on .rc{width:auto;height:auto;background:none;color:inherit;font-size:12px;opacity:.85;border-radius:0;display:inline}
 .chip.a{background:light-dark(#f1eaf6,#261c2e)}
 .lab{color:var(--mute);font-size:13px;margin-right:2px;align-self:center}
 .ex{font-style:italic;color:light-dark(#24575e,#a6cfd0);margin-top:4px}
@@ -162,12 +174,14 @@ button:focus-visible,.row:focus-visible{outline:3px solid var(--gold);outline-of
     <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp-এ পাঠাও</a>
   </div>
 
+  <section class="panel coach" id="coach" aria-live="polite"></section>
   <div class="tabs" id="tabs"></div>
   <p class="step" id="step"></p>
 
   <section class="panel" id="study">
     <div class="phead"><h2 id="ptitle"></h2>
       <div class="seg"><button id="mAll" class="on">সব শব্দ একসাথে</button><button id="mFlash">ফ্ল্যাশকার্ড</button></div>
+      <button class="rd" id="readAll" style="margin-left:0"></button>
     </div>
     <div class="grid" id="grid"></div>
     <div class="flash hide" id="flash">
@@ -199,7 +213,7 @@ button:focus-visible,.row:focus-visible{outline:3px solid var(--gold);outline-of
 <div id="vPractice" class="hide">
   <section class="panel" id="pSetup">
     <div class="phead"><h2>ফ্ল্যাশকার্ড প্র্যাকটিস <small>· Anki-র মতো</small></h2></div>
-    <p class="step" style="margin:0">যেসব গ্রুপ প্র্যাকটিস করতে চাও সেগুলো বেছে নাও — Word Smart II আর GregMat, দুই তালিকা থেকেই।</p>
+    <p class="step" style="margin:0">যেসব গ্রুপ প্র্যাকটিস করতে চাও সেগুলো বেছে নাও — সব তালিকা থেকেই। পরীক্ষায় বা এখানে “Again” চাপা শব্দগুলো নিজে থেকেই “ভুলের তালিকা”-য় জমা হয়।</p>
     <div class="tools" style="margin-top:12px"><button id="selAll">সব গ্রুপ</button><button id="selNone">সব বাদ</button><button id="selToday">আজকের গ্রুপ</button><button id="selDue">যেগুলোর রিভিউ বাকি</button></div>
     <div class="chips" id="chips"></div>
     <div class="optrow"><span>কার্ডের সামনে</span><button data-o="front" data-v="word" class="on">ইংরেজি শব্দ</button><button data-o="front" data-v="bn">বাংলা অর্থ</button></div>
@@ -275,6 +289,16 @@ function pic(x,cls='',link=true){
 const $=id=>document.getElementById(id);
 const LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* ---------- read marks + mistake tracker (keys = x.k, same as practice) ---------- */
+let READ=store.get('ws2-read')||{}, MISS=store.get('ws2-miss')||{};
+const KEY={}; // x.k -> word object, all lists
+const isRead=x=>!!READ[x.k];
+function setRead(x,on){if(on)READ[x.k]=Date.now();else delete READ[x.k];store.set('ws2-read',READ)}
+function markMiss(x){const m=MISS[x.k]||{n:0,ok:0};m.n++;m.ok=0;m.t=Date.now();MISS[x.k]=m;store.set('ws2-miss',MISS)}
+function markOk(x){const m=MISS[x.k];if(m){m.ok++;store.set('ws2-miss',MISS)}}
+const missActive=()=>Object.entries(MISS).filter(([k,m])=>m.ok<2&&KEY[k]).sort((a,b)=>b[1].n-a[1].n||b[1].t-a[1].t).map(([k])=>KEY[k]);
+const missBadge=x=>{const m=MISS[x.k];return m&&m.ok<2?`<span class="missb" title="পরীক্ষা বা প্র্যাকটিসে ভুল হয়েছে">⚠ ${bnD(m.n)} বার ভুল</span>`:''};
+const readCount=ws=>ws.filter(isRead).length;
 
 const now=new Date();const today0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
 const dayInfo=b=>{const s=new Date(b.start[0],b.start[1],b.start[2]),diff=Math.round((today0-s)/864e5);return{start:s,todayDay:Math.min(Math.max(diff+1,1),b.days),finished:diff+1>b.days}};
@@ -317,8 +341,8 @@ function header(){
   $('wa').href='https://wa.me/?text='+encodeURIComponent(txt+url);
 }
 function tabs(){
-  const gs=groupsOfDay(day);
-  $('tabs').innerHTML=gs.map((g,i)=>`<button class="tab ${i===gi?'on':''}" data-i="${i}"><span>${bnD(i+1)}</span>Group ${g}</button>`).join('');
+  const gs=groupsOfDay(day);coach();
+  $('tabs').innerHTML=gs.map((g,i)=>{const r=readCount(groups[g]),n=groups[g].length;return `<button class="tab ${i===gi?'on':''}" data-i="${i}"><span>${bnD(i+1)}</span>Group ${g}<span class="rc">${r===n?'✓ পড়া শেষ':bnD(r)+'/'+bnD(n)}</span></button>`}).join('');
   $('step').innerHTML=`${day===todayDay?'আজকের':'Day '+bnD(day)+'-এর'} ${bnD(gs.length)}টি ধাপের <b>${ord(gi+1)} ধাপে</b> আছ: <b>Group ${gs[gi]}</b> (${fmt(dateOf(day))})`;
   study();
 }
@@ -327,21 +351,21 @@ function study(){
   $('ptitle').innerHTML=`Group ${g} <small>· ${bnD(ws.length)}টি শব্দ</small>`;
   $('mAll').classList.toggle('on',mode==='all');$('mFlash').classList.toggle('on',mode==='flash');
   $('grid').classList.toggle('hide',mode!=='all');$('flash').classList.toggle('hide',mode!=='flash');
-  $('grid').innerHTML=ws.map((x,i)=>`<article class="card">${pic(x)}
-    <div class="hw"><span class="n">${bnD(i+1)}</span><span class="w">${esc(x.word)}</span><span class="p">${esc(x.pron)}</span></div>
+  $('grid').innerHTML=ws.map((x,i)=>`<article class="card ${isRead(x)?'read':''}" data-k="${esc(x.k)}">${pic(x)}
+    <div class="hw"><span class="n">${bnD(i+1)}</span><span class="w">${esc(x.word)}</span><span class="p">${esc(x.pron)}</span>${missBadge(x)}<button class="rd ${isRead(x)?'on':''}" data-k="${esc(x.k)}" aria-pressed="${isRead(x)}">${isRead(x)?'✓ পড়া হয়েছে':'পড়েছি'}</button></div>
     <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}
     <div class="syn"><span class="lab">Syn:</span>${x.syn.split(',').map(s=>`<span class="chip">${esc(s.trim())}</span>`).join('')}
     ${x.ant?`<span class="lab">&nbsp;Ant:</span><span class="chip a">${esc(x.ant)}</span>`:''}</div>
     <div class="ex">${markEx(x.ex,x.word)}</div></article>`).join('');
   const st=ST[g];
   $('story').innerHTML=st?`<h3>গল্পে আজকের শব্দগুলো</h3><div class="stt">${esc(st.title)}</div>`+st.story.split(/\n\s*\n/).map(p=>'<p>'+esc(p).replace(/\[\[(.+?)\]\]/g,'<b>$1</b>')+'</p>').join('')+`<div class="moral">Moral: ${esc(st.moral)}</div>`:'';
-  fcard();
+  fcard();readAllBtn();
   const best=store.get(B.pfx+'-best-'+g);
   $('toExam').textContent='✍ I want to Sit for Exam'+(best!=null?`  (সেরা স্কোর ${bnD(best)}/২০)`:'');
 }
 function fcard(){
   const ws=groups[groupsOfDay(day)[gi]];fi=Math.max(0,Math.min(fi,ws.length-1));const x=ws[fi];
-  $('fcard').innerHTML=flip?`<div>${pic(x,'sm',false)}<div class="w" style="font-size:24px">${esc(x.word)}</div><p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}<p class="syn" style="justify-content:center"><span class="lab">Syn:</span> ${esc(x.syn)}${x.ant?' &nbsp;·&nbsp; <span class="lab">Ant:</span> '+esc(x.ant):''}</p><p class="ex">${markEx(x.ex,x.word)}</p></div>`
+  $('fcard').innerHTML=flip?`<div>${pic(x,'sm',false)}<div class="w" style="font-size:24px">${esc(x.word)}</div><p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}<p class="syn" style="justify-content:center"><span class="lab">Syn:</span> ${esc(x.syn)}${x.ant?' &nbsp;·&nbsp; <span class="lab">Ant:</span> '+esc(x.ant):''}</p><p class="ex">${markEx(x.ex,x.word)}</p>${missBadge(x)}</div>`
     :`<div><div class="w">${esc(x.word)}</div><p class="p" style="color:var(--gold)">${esc(x.pron)}</p><p class="note">অর্থ দেখতে চাপ দাও</p></div>`;
   $('fpos').textContent=bnD(fi+1)+' / '+bnD(ws.length);
 }
@@ -371,11 +395,12 @@ function buildExam(g){
       const c=useAnt?y.ant:syn1(y), ds=[useAnt?syn1(y):(y.ant||null)].filter(Boolean);
       const bad=new Set([c.toLowerCase(),...ds.map(d=>d.toLowerCase()),...y.syn.toLowerCase().split(',').map(s=>s.trim())]);
       ds.push(...pickOthers(useAnt?allAnt:allSyn,3-ds.length,r,bad));
-      qs.push(mcq(t,`${x.word.toUpperCase()} : ${(useAnt?x.ant:syn1(x)).toUpperCase()} :: ${y.word.toUpperCase()} : ?`,c,ds,r,`${useAnt?'বিপরীত':'সমার্থক'} সম্পর্ক — ${y.word}: ${y.bn}`))}
+      qs.push(mcq(t,`${x.word.toUpperCase()} : ${(useAnt?x.ant:syn1(x)).toUpperCase()} :: ${y.word.toUpperCase()} : ?`,c,ds,r,`${useAnt?'বিপরীত':'সমার্থক'} সম্পর্ক — ${y.word}: ${y.bn}`));qs[qs.length-1].x=y}
     else if(t==='SENTENCE COMPLETION'){const s=x.ex.replace(stemRe(x.word),'______');qs.push(mcq(t,s,x.word,shuffle(others,r).slice(0,3).map(y=>y.word),r,why(x)))}
     else if(t==='MEANING'){qs.push(mcq(t,`${x.word.toUpperCase()} means —`,gloss(x),pickOthers(others.map(gloss).concat(allGl),3,r,new Set([gloss(x).toLowerCase()])),r,why(x)))}
     else if(t==='WORD FROM MEANING'){qs.push(mcq(t,`Which word means ‘${gloss(x)}’?`,x.word,shuffle(others,r).slice(0,3).map(y=>y.word),r,why(x)))}
     else {qs.push(mcq(t,`‘${x.bn}’ — কোন শব্দের অর্থ?`,x.word,shuffle(others,r).slice(0,3).map(y=>y.word),r,why(x)))}
+    if(!qs[qs.length-1].x)qs[qs.length-1].x=x;
   }}
   return {g,qs,pick:Array(qs.length).fill(-1),done:false};
 }
@@ -389,23 +414,53 @@ function renderExam(){
   $('ans').textContent=bnD(e.pick.filter(p=>p>=0).length);
   $('submit').textContent=e.done?'আবার দাও':'Submit';
   if(e.done){const s=e.pick.filter((p,i)=>p===e.qs[i].ans).length;
-    $('result').innerHTML=`<div class="score"><b>${bnD(s)} / ${bnD(e.qs.length)}</b>${s>=16?'দারুণ! তুমি প্রস্তুত।':s>=12?'ভালো হয়েছে, ভুলগুলো আরেকবার দেখে নাও।':'শব্দগুলো আরেকবার পড়ে আবার চেষ্টা করো।'}</div>`}
+    const wr=[...new Set(e.qs.filter((q,i)=>e.pick[i]!==q.ans).map(q=>q.x.word))];
+    $('result').innerHTML=`<div class="score"><b>${bnD(s)} / ${bnD(e.qs.length)}</b>${s>=16?'দারুণ! তুমি প্রস্তুত।':s>=12?'ভালো হয়েছে, ভুলগুলো আরেকবার দেখে নাও।':'শব্দগুলো আরেকবার পড়ে আবার চেষ্টা করো।'}</div>`+
+      (wr.length?`<p class="note">⚠ ভুল হয়েছে: <b>${wr.map(esc).join(', ')}</b> — এগুলো তোমার “ভুলের তালিকা”-য় রাখা হলো। উপরের কোচ বক্স থেকে প্র্যাকটিস করো।</p>`:'')}
   else $('result').innerHTML='';
 }
 function openExam(){exam=buildExam(groupsOfDay(day)[gi]);$('study').classList.add('hide');$('exam').classList.remove('hide');renderExam();$('exam').scrollIntoView({behavior:'smooth',block:'start'})}
 function closeExam(){$('exam').classList.add('hide');$('study').classList.remove('hide');study()}
 
+function tabsOnly(){const gs=groupsOfDay(day);document.querySelectorAll('#tabs .tab').forEach((b,i)=>{const ws=groups[gs[i]],r=readCount(ws);b.querySelector('.rc').textContent=r===ws.length?'✓ পড়া শেষ':bnD(r)+'/'+bnD(ws.length)})}
+function readAllBtn(){const ws=groups[groupsOfDay(day)[gi]],all=readCount(ws)===ws.length;const b=$('readAll');b.classList.toggle('on',all);b.textContent=all?'✓ পুরো গ্রুপ পড়া শেষ':'পুরো গ্রুপ পড়া হয়েছে ✓'}
+function coach(){
+  if(!B||!B.W.length){$('coach').innerHTML='';return}
+  const tot=B.W.length,rd=readCount(B.W),pc=Math.round(rd*100/tot),miss=missActive(),sg=[];
+  // 1) earlier open days with unread words
+  for(let d=1;d<todayDay&&sg.length<2;d++){if(!isOpen(d))continue;const ws=groupsOfDay(d).flatMap(g=>groups[g]),left=ws.length-readCount(ws);
+    if(left)sg.push(`📖 Day ${bnD(d)}-এর ${bnD(left)}টি শব্দ এখনো পড়া হয়নি। <button data-go="${d}">Day ${bnD(d)} খোলো</button>`)}
+  // 2) groups fully read but no exam yet
+  for(const g of Object.keys(groups).map(Number)){if(sg.length>=3)break;const d=Math.ceil(g/B.per);
+    if(isOpen(d)&&readCount(groups[g])===groups[g].length&&store.get(B.pfx+'-best-'+g)==null)sg.push(`✍ Group ${g} পড়া শেষ — এখন পরীক্ষা দিয়ে যাচাই করো। <button data-go="${d}">যাও</button>`)}
+  // 3) weak exam scores
+  for(const g of Object.keys(groups).map(Number)){if(sg.length>=4)break;const b=store.get(B.pfx+'-best-'+g);if(b!=null&&b<12)sg.push(`🔁 Group ${g}-এর পরীক্ষায় সেরা স্কোর ${bnD(b)}/২০ — আরেকবার পড়ে আবার পরীক্ষা দাও। <button data-go="${Math.ceil(g/B.per)}">যাও</button>`)}
+  if(miss.length)sg.unshift(`⚠ তোমার ভুলের তালিকায় ${bnD(miss.length)}টি শব্দ আছে। আগে এগুলো ঝালিয়ে নাও — দুইবার পরপর ঠিক হলে তালিকা থেকে সরে যাবে।`);
+  if(!sg.length)sg.push(rd===tot?'🎉 এই তালিকার সব শব্দ পড়া শেষ! এখন প্র্যাকটিস পেজে Anki রিভিউ চালিয়ে যাও।':'✅ সব ঠিকঠাক চলছে। আজকের শব্দগুলো পড়ে “পড়েছি” চাপো, তারপর পরীক্ষা দাও।');
+  $('coach').innerHTML=`<div class="phead" style="margin:0"><h2 style="font-size:20px">তোমার কোচ <small>· ${esc(B.name)}</small></h2><span><b>${bnD(rd)}</b> / ${bnD(tot)} শব্দ পড়া হয়েছে (${bnD(pc)}%)</span></div>
+    <div class="bar"><i style="width:${pc}%"></i></div>
+    ${sg.map(t=>`<div class="sg">${t}</div>`).join('')}
+    ${miss.length?`<div class="row2"><span class="lab">সবচেয়ে বেশি ভুল:</span>${miss.slice(0,10).map(x=>`<span class="mw">${esc(x.word)}<small>×${bnD(MISS[x.k].n)}</small></span>`).join('')}</div>
+    <div class="row2"><button class="go" id="missPractice">⚠ ভুলগুলো প্র্যাকটিস করো (${bnD(miss.length)})</button><button class="ghost" id="missClear">ভুলের তালিকা মুছে দাও</button></div>`:''}`;
+}
 function plan(){
   $('plan').innerHTML=Array.from({length:B.days},(_,i)=>{const d=i+1,gs=groupsOfDay(d),n=gs.reduce((a,g)=>a+groups[g].length,0),op=isOpen(d);
     return `<div class="row ${d===todayDay&&!finished?'today':''} ${op?'open':''}" ${op?`tabindex="0" data-d="${d}"`:''}>
       <div><b>Day ${bnD(d)}</b><small>${fmt(dateOf(d))}</small></div>
       <div>${gs.map(g=>'Group '+g).join(' + ')}<small>${bnD(n)}টি শব্দ · ${esc(groups[gs[0]][0].word)} … ${esc(groups[gs[gs.length-1]].slice(-1)[0].word)}</small></div>
-      <div class="st">${d===day?'● দেখছ':op?(d===todayDay?'আজ':'খোলা'):LOCK}</div></div>`}).join('');
+      <div class="st">${d===day?'● দেখছ':op?(d===todayDay?'আজ':'খোলা'):LOCK}${(()=>{const ws=gs.flatMap(g=>groups[g]),r=readCount(ws);return r?`<small>${r===ws.length?'✓ পড়া শেষ':bnD(r)+'/'+bnD(ws.length)+' পড়া'}</small>`:''})()}</div></div>`}).join('');
 }
 function goDay(d){day=d;gi=0;fi=0;flip=false;closeExam();tabs();plan();window.scrollTo({top:$('tabs').offsetTop-20,behavior:'smooth'})}
 
 document.addEventListener('click',ev=>{
   const t=ev.target.closest('button,.row');if(!t)return;
+  if(t.classList.contains('rd')&&t.dataset.k){const x=KEY[t.dataset.k];setRead(x,!isRead(x));const c=t.closest('.card');
+    if(c){c.classList.toggle('read',isRead(x));t.classList.toggle('on',isRead(x));t.setAttribute('aria-pressed',isRead(x));t.textContent=isRead(x)?'✓ পড়া হয়েছে':'পড়েছি'}
+    tabsOnly();readAllBtn();plan();coach();return}
+  if(t.id==='readAll'){const ws=groups[groupsOfDay(day)[gi]],all=readCount(ws)===ws.length;ws.forEach(x=>setRead(x,!all));study();tabsOnly();plan();coach();return}
+  if(t.dataset.go){goDay(+t.dataset.go);return}
+  if(t.id==='missPractice'){sess=null;sel=new Set(['miss']);saveSel();opt.mode='cram';store.set('ws2-opt',opt);location.hash='#practice';return}
+  if(t.id==='missClear'){if(!t.dataset.confirm){t.dataset.confirm=1;t.textContent='নিশ্চিত? আবার চাপো';return}MISS={};store.set('ws2-miss',MISS);coach();if(mode==='all')study();return}
   if(t.classList.contains('tab')){gi=+t.dataset.i;fi=0;flip=false;closeExam();tabs()}
   else if(t.id==='mAll'){mode='all';study()}else if(t.id==='mFlash'){mode='flash';study()}
   else if(t.id==='fcard'){flip=!flip;fcard()}
@@ -417,6 +472,7 @@ document.addEventListener('click',ev=>{
     const left=exam.pick.filter(p=>p<0).length;
     if(left&&!t.dataset.confirm){t.dataset.confirm=1;t.textContent=`${bnD(left)}টি বাকি — তবুও Submit`;return}
     delete t.dataset.confirm;exam.done=true;
+    exam.qs.forEach((q,i)=>exam.pick[i]===q.ans?markOk(q.x):markMiss(q.x));coach();
     const s=exam.pick.filter((p,i)=>p===exam.qs[i].ans).length,k=B.pfx+'-best-'+exam.g;store.set(k,Math.max(s,store.get(k)??0));
     renderExam();$('exam').scrollIntoView({behavior:'smooth'})}
   else if(t.classList.contains('row')&&t.dataset.d)goDay(+t.dataset.d);
@@ -475,9 +531,10 @@ function grade(c,r,now){ // returns new card state
 function gStats(key,now){let n=0,d=0,l=0;for(const x of PG[key]||[]){const c=srs[x.k];if(!c||c.t==='new')n++;else{if(c.due<=now)d++;if(c.t==='review'&&c.ivl>=21)l++}}return{n,d,l}}
 function setup(){
   sess=null;$('pSetup').classList.remove('hide');$('pSession').classList.add('hide');
+  const mz=missActive();if(mz.length)PG.miss=mz;else delete PG.miss;
   for(const k of [...sel])if(!PG[k])sel.delete(k);
   const now=Date.now();
-  $('chips').innerHTML=Object.values(BOOKS).filter(b=>b.W.length).map(b=>`<div class="chiphd">${b.name}</div>`+
+  $('chips').innerHTML=(PG.miss?`<div class="chiphd">আমার ভুলগুলো</div><button class="gc ${sel.has('miss')?'on':''}" data-g="miss" aria-pressed="${sel.has('miss')}" style="grid-column:span 2"><b>⚠ ভুলের তালিকা</b><small>${bnD(PG.miss.length)}টি শব্দ · সব তালিকা থেকে</small></button>`:'')+Object.values(BOOKS).filter(b=>b.W.length).map(b=>`<div class="chiphd">${b.name}</div>`+
     Object.keys(b.groups).map(Number).sort((p,q)=>p-q).map(g=>{const key=b.key+':'+g,s=gStats(key,now),on=sel.has(key);
     return `<button class="gc ${on?'on':''}" data-g="${key}" aria-pressed="${on}"><b>Group ${g}</b><small>${s.d?bnD(s.d)+' রিভিউ · ':''}${bnD(s.n)} নতুন</small></button>`}).join('')).join('');
   document.querySelectorAll('.optrow button').forEach(b=>b.classList.toggle('on',opt[b.dataset.o]===b.dataset.v));
@@ -490,7 +547,7 @@ function setup(){
   $('pStart').textContent=sel.size?(total?`শুরু করো · ${bnD(total)}টি কার্ড`:'আজ রিভিউ নেই — Cram মোড বেছে নাও'):'অন্তত একটা গ্রুপ বেছে নাও';
 }
 function startSess(){
-  const now=Date.now(),ws=[...sel].flatMap(key=>PG[key]);
+  const now=Date.now(),ws=[...new Set([...sel].flatMap(key=>PG[key]))];
   const r=Math.random;
   if(opt.mode==='cram'){sess={cram:true,q:shuffle(ws,r),done:0,seen:0}}
   else{
@@ -544,6 +601,7 @@ function reveal(){
 }
 function rate(r){
   const s=sess;if(!s||!s.cur||!s.shown)return;const x=s.cur.x,now=Date.now();
+  if(r===1)markMiss(x);else if(r>=3)markOk(x);
   if(s.cram){s.q.shift();if(r===1)s.q.splice(Math.min(3,s.q.length),0,x);else if(r===2)s.q.splice(Math.min(8,s.q.length),0,x);else s.done++}
   else{
     const c=grade(card(x.k),r,now);srs[x.k]=c;saveSrs();
@@ -556,7 +614,7 @@ document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b||$('vPractice').classList.contains('hide'))return;
   if(b.dataset.g){const key=b.dataset.g;sel.has(key)?sel.delete(key):sel.add(key);saveSel();setup()}
   else if(b.dataset.o){opt[b.dataset.o]=b.dataset.v;store.set('ws2-opt',opt);setup()}
-  else if(b.id==='selAll'){Object.keys(PG).forEach(key=>sel.add(key));saveSel();setup()}
+  else if(b.id==='selAll'){Object.keys(PG).filter(key=>key!=='miss').forEach(key=>sel.add(key));saveSel();setup()}
   else if(b.id==='selNone'){sel.clear();saveSel();setup()}
   else if(b.id==='selToday'){sel=new Set(Object.values(BOOKS).flatMap(bk=>{const t=dayInfo(bk);return t.finished?[]:gDay(bk,t.todayDay).map(g=>bk.key+':'+g)}));saveSel();setup()}
   else if(b.id==='selDue'){const now=Date.now();sel=new Set(Object.keys(PG).filter(key=>gStats(key,now).d>0));saveSel();setup()}
@@ -583,6 +641,7 @@ const loadBook=b=>Promise.all(b.ids.map((id,i)=>embedded(id,b.files[i],i||b.key!
   b.W=rows.map(([g,word,pron,en,bn,ex,syn,ant])=>({b:b.key,k:b.key==='ws'?word:b.key+':'+word,g,word,pron,en,bn,ex,syn,ant}));
   b.groups={};for(const x of b.W)(b.groups[x.g]=b.groups[x.g]||[]).push(x);
   for(const g in b.groups)PG[b.key+':'+g]=b.groups[g];
+  for(const x of b.W)KEY[x.k]=x;
 });
 Promise.all(Object.values(BOOKS).map(loadBook)).then(()=>{
   loaded=true;W=B.W;groups=B.groups;ST=B.ST;
