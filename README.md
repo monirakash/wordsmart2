@@ -5,6 +5,9 @@ A daily vocabulary website for IBA MBA admission prep. It has 829 words from *Wo
 ## Word Smart I section
 The **Word Smart I** tab (`#wordsmart1`) has the 841 words of *Word Smart* (book 1). They are in 42 groups of 20–21 words, and like Word Smart II every group runs from A to Z: 2 groups a day for 21 days from 12 Dec 2026. Each word has pronunciation, English and Bangla meaning, a memory trick, synonyms, an antonym, an example and a photo or emoji, and every group has a story and a 20-question exam.
 
+## IBA Hit Parade section
+The **IBA Hit Parade** tab (`#hitparade`) has the 800 high-frequency words of *The IBA Vocabulary Hit Parade*. They are in 40 groups of 20 words, and every group runs from A to Z, like Word Smart I and II: 2 groups a day for 20 days from 14 Dec 2026. Each word has the same study material as the other lists, and every group has its own story and a 20-question exam.
+
 ## GregMat section
 The **GregMat ভোকাব** tab (`#gregmat`) has the 960 words of the GregMat vocabulary list in 32 groups. It works the same way: one group a day for 32 days from 12 Dec 2026.
 
