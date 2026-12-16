@@ -61,6 +61,17 @@ h1{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:6px 0 8px;font-weight:7
 .card.read{border-left-color:#2e9e6b!important}.card.read .hw .w::after{content:" ✓";color:#2e9e6b;font-size:18px}
 .missb{background:light-dark(#fde6e0,#3a1d17);color:light-dark(#b23a22,#ff9a80);border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700}
 .coach{display:grid;gap:10px}
+.lvl{display:flex;gap:6px;align-items:center;margin:8px 0 2px;flex-wrap:wrap}
+.lvl .lab{margin-right:2px}
+.lvl button{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600;min-height:32px}
+.lvl button[data-lv=e].on{background:#2e9e6b;border-color:#2e9e6b;color:#fff}
+.lvl button[data-lv=m].on{background:#d99a1e;border-color:#d99a1e;color:#fff}
+.lvl button[data-lv=h].on{background:#d9452b;border-color:#d9452b;color:#fff}
+.card.lv-e{border-top:4px solid #2e9e6b}.card.lv-m{border-top:4px solid #d99a1e}.card.lv-h{border-top:4px solid #d9452b}
+.lvf{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:-6px 0 14px}
+.lvf button{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:3px 12px;font-size:14px;font-weight:600;min-height:34px}
+.lvf button.on{background:var(--green);border-color:var(--green);color:#fff}
+.lvc{display:flex;gap:8px;flex-wrap:wrap}.lvc span{border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;color:#fff}
 .srch{position:relative;margin-top:14px;max-width:640px}
 .srch input{width:100%;min-height:46px;border-radius:12px;border:2px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;padding:8px 14px 8px 40px;font:inherit;font-size:16px}
 .srch input::placeholder{color:rgba(255,255,255,.75)}.srch input:focus{outline:none;border-color:#ff8a6b;background:rgba(255,255,255,.18)}
@@ -212,6 +223,7 @@ button:focus-visible,.row:focus-visible{outline:3px solid var(--gold);outline-of
       <div class="seg"><button id="mAll" class="on">সব শব্দ একসাথে</button><button id="mFlash">ফ্ল্যাশকার্ড</button></div>
       <button class="rd" id="readAll" style="margin-left:0"></button>
     </div>
+    <div class="lvf" id="lvf"></div>
     <div class="grid" id="grid"></div>
     <div class="flash hide" id="flash">
       <button class="fcard" id="fcard"></button>
@@ -335,6 +347,14 @@ function markOk(x){const m=MISS[x.k];if(m){m.ok++;store.set('ws2-miss',MISS)}}
 const missActive=()=>Object.entries(MISS).filter(([k,m])=>m.ok<2&&KEY[k]).sort((a,b)=>b[1].n-a[1].n||b[1].t-a[1].t).map(([k])=>KEY[k]);
 const missBadge=x=>{const m=MISS[x.k];return m&&m.ok<2?`<span class="missb" title="পরীক্ষা বা প্র্যাকটিসে ভুল হয়েছে">⚠ ${bnD(m.n)} বার ভুল</span>`:''};
 const readCount=ws=>ws.filter(isRead).length;
+/* ---------- easy / medium / hard marks, saved per headword so they show in every list ---------- */
+let LVL=store.get('ws2-lvl')||{};
+const LV={e:['সহজ','#2e9e6b'],m:['মাঝারি','#d99a1e'],h:['কঠিন','#d9452b']};
+const lwKey=x=>String(x.word).toLowerCase().trim();
+const lvOf=x=>LVL[lwKey(x)]||'';
+function setLv(x,v){const k=lwKey(x);if(!v||LVL[k]===v)delete LVL[k];else LVL[k]=v;store.set('ws2-lvl',LVL)}
+const lvBtns=x=>`<div class="lvl" data-lk="${esc(x.k)}"><span class="lab">আমার কাছে:</span>${Object.entries(LV).map(([v,[t]])=>`<button data-lv="${v}" class="${lvOf(x)===v?'on':''}" aria-pressed="${lvOf(x)===v}">${t}</button>`).join('')}</div>`;
+let lvF='all'; // filter in the study grid: all | e | m | h | none
 /* ---------- search + cross-links over every list ---------- */
 const IDX=new Map(); // headword (lower case) -> [x, ...] one per list it is in
 const ORDER=['hp','w1','ws','gm','all']; // which copy to show first
@@ -358,7 +378,7 @@ function openWord(w){
   const xs=IDX.get(norm(w));if(!xs)return;const x=xs[0],rel=related(norm(w));
   $('wdin').innerHTML=`<button class="x" id="wdx" aria-label="বন্ধ করো">✕</button>${pic(x)}
     <div class="hw"><span class="w">${esc(x.word)}</span><span class="p">${esc(x.pron)}</span>${missBadge(x)}</div>
-    <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}${synChips(x)}<div class="ex">${markEx(x.ex,x.word)}</div>
+    <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}${synChips(x)}<div class="ex">${markEx(x.ex,x.word)}</div>${lvBtns(x)}
     <h4>কোথায় আছে — চাপ দিলে ওই গ্রুপ খুলবে</h4><div class="where">${xs.map(y=>`<button data-goto="${esc(y.k)}">${esc(where(y))}</button>`).join('')}</div>
     ${rel.length?`<h4>যেসব শব্দের Syn/Ant-এ “${esc(x.word)}” আছে</h4><div class="syn">${rel.slice(0,24).map(([y,t])=>`<button class="chip lk ${t==='ant'?'a':''}" data-w="${esc(norm(y.word))}">${esc(y.word)}${t==='ant'?' (উল্টো)':''}</button>`).join('')}</div>`:''}`;
   const d=$('wdlg');if(!d.open)d.showModal();$('wdin').scrollTop=0;
@@ -459,11 +479,14 @@ function study(){
   $('ptitle').innerHTML=`Group ${g} <small>· ${bnD(ws.length)}টি শব্দ</small>`;
   $('mAll').classList.toggle('on',mode==='all');$('mFlash').classList.toggle('on',mode==='flash');
   $('grid').classList.toggle('hide',mode!=='all');$('flash').classList.toggle('hide',mode!=='flash');
-  $('grid').innerHTML=ws.map((x,i)=>`<article class="card ${isRead(x)?'read':''}" data-k="${esc(x.k)}">${pic(x)}
+  const cnt={e:0,m:0,h:0,none:0};ws.forEach(x=>cnt[lvOf(x)||'none']++);
+  $('lvf').innerHTML=[['all','সব',ws.length],['e','সহজ',cnt.e],['m','মাঝারি',cnt.m],['h','কঠিন',cnt.h],['none','চিহ্ন নেই',cnt.none]].map(([v,t,n])=>`<button data-lf="${v}" class="${lvF===v?'on':''}">${t} (${bnD(n)})</button>`).join('');
+  const show=x=>lvF==='all'||(lvF==='none'?!lvOf(x):lvOf(x)===lvF);
+  $('grid').innerHTML=ws.map((x,i)=>!show(x)?'':`<article class="card ${isRead(x)?'read':''} ${lvOf(x)?'lv-'+lvOf(x):''}" data-k="${esc(x.k)}">${pic(x)}
     <div class="hw"><span class="n">${bnD(i+1)}</span><span class="w">${esc(x.word)}</span><span class="p">${esc(x.pron)}</span>${missBadge(x)}<button class="rd ${isRead(x)?'on':''}" data-k="${esc(x.k)}" aria-pressed="${isRead(x)}">${isRead(x)?'✓ পড়া হয়েছে':'পড়েছি'}</button></div>
     <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}
     ${synChips(x)}
-    <div class="ex">${markEx(x.ex,x.word)}</div>${alsoIn(x)}</article>`).join('');
+    <div class="ex">${markEx(x.ex,x.word)}</div>${lvBtns(x)}${alsoIn(x)}</article>`).join('')||'<p class="note">এই ফিল্টারে কোনো শব্দ নেই।</p>';
   const st=ST[g];
   $('story').innerHTML=st?`<h3>গল্পে আজকের শব্দগুলো</h3><div class="stt">${esc(st.title)}</div>`+st.story.split(/\n\s*\n/).map(p=>'<p>'+esc(p).replace(/\[\[(.+?)\]\]/g,'<b>$1</b>')+'</p>').join('')+`<div class="moral">Moral: ${esc(st.moral)}</div>`:'';
   fcard();readAllBtn();
@@ -546,6 +569,9 @@ function coach(){
   if(!sg.length)sg.push(rd===tot?'🎉 এই তালিকার সব শব্দ পড়া শেষ! এখন প্র্যাকটিস পেজে Anki রিভিউ চালিয়ে যাও।':'✅ সব ঠিকঠাক চলছে। আজকের শব্দগুলো পড়ে “পড়েছি” চাপো, তারপর পরীক্ষা দাও।');
   $('coach').innerHTML=`<div class="phead" style="margin:0"><h2 style="font-size:20px">তোমার কোচ <small>· ${esc(B.name)}</small></h2><span><b>${bnD(rd)}</b> / ${bnD(tot)} শব্দ পড়া হয়েছে (${bnD(pc)}%)</span></div>
     <div class="bar"><i style="width:${pc}%"></i></div>
+    ${(()=>{const c={e:0,m:0,h:0};B.W.forEach(x=>{const v=lvOf(x);if(v)c[v]++});const n=c.e+c.m+c.h;
+      return n?`<div class="row2"><span class="lab">তোমার চিহ্ন:</span><span class="lvc">${Object.entries(LV).map(([v,[t,col]])=>`<span style="background:${col}">${t} ${bnD(c[v])}</span>`).join('')}</span>${c.h?`<button class="go" data-lvp="h">কঠিনগুলো প্র্যাকটিস করো (${bnD(c.h)})</button>`:''}</div>`
+      :`<div class="sg">🏷️ প্রতিটি শব্দের নিচে “সহজ / মাঝারি / কঠিন” চাপো — পরে শুধু কঠিনগুলো আলাদা করে পড়তে পারবে।</div>`})()}
     ${sg.map(t=>`<div class="sg">${t}</div>`).join('')}
     ${miss.length?`<div class="row2"><span class="lab">সবচেয়ে বেশি ভুল:</span>${miss.slice(0,10).map(x=>`<span class="mw">${esc(x.word)}<small>×${bnD(MISS[x.k].n)}</small></span>`).join('')}</div>
     <div class="row2"><button class="go" id="missPractice">⚠ ভুলগুলো প্র্যাকটিস করো (${bnD(miss.length)})</button><button class="ghost" id="missClear">ভুলের তালিকা মুছে দাও</button></div>`:''}`;
@@ -561,6 +587,12 @@ function goDay(d){day=d;gi=0;fi=0;flip=false;closeExam();tabs();plan();window.sc
 
 document.addEventListener('click',ev=>{
   const t=ev.target.closest('button,.row');if(!t)return;
+  if(t.dataset.lv){const box=t.closest('[data-lk]'),x=KEY[box.dataset.lk];setLv(x,t.dataset.lv);
+    document.querySelectorAll('[data-lk]').forEach(b=>{const y=KEY[b.dataset.lk];if(lwKey(y)!==lwKey(x))return;b.querySelectorAll('button').forEach(bb=>{const on=lvOf(y)===bb.dataset.lv;bb.classList.toggle('on',on);bb.setAttribute('aria-pressed',on)})});
+    if(t.closest('#grid')){const c=t.closest('.card');c.classList.remove('lv-e','lv-m','lv-h');if(lvOf(x))c.classList.add('lv-'+lvOf(x));if(lvF!=='all')study();else{const ws=groups[groupsOfDay(day)[gi]];const cnt={e:0,m:0,h:0,none:0};ws.forEach(y=>cnt[lvOf(y)||'none']++);document.querySelectorAll('#lvf button').forEach(b=>{const v=b.dataset.lf;b.textContent=b.textContent.replace(/\(.*\)/,'('+bnD(v==='all'?ws.length:cnt[v])+')')})}}
+    coach();return}
+  if(t.dataset.lf){lvF=t.dataset.lf;study();return}
+  if(t.dataset.lvp){sess=null;sel=new Set(['lvl:'+t.dataset.lvp]);saveSel();opt.mode='cram';store.set('ws2-opt',opt);location.hash='#practice';if(!$('vPractice').classList.contains('hide'))setup();return}
   if(t.dataset.w){$('qres').innerHTML='';openWord(t.dataset.w);return}
   if(t.dataset.goto){goTo(t.dataset.goto);return}
   if(t.classList.contains('rd')&&t.dataset.k){const x=KEY[t.dataset.k];setRead(x,!isRead(x));const c=t.closest('.card');
@@ -642,9 +674,11 @@ function gStats(key,now){let n=0,d=0,l=0;for(const x of PG[key]||[]){const c=srs
 function setup(){
   sess=null;$('pSetup').classList.remove('hide');$('pSession').classList.add('hide');
   const mz=missActive();if(mz.length)PG.miss=mz;else delete PG.miss;
+  for(const v of Object.keys(LV)){const ws=Object.keys(LVL).filter(w=>LVL[w]===v&&IDX.has(norm(w))).map(w=>best(w));if(ws.length)PG['lvl:'+v]=ws;else delete PG['lvl:'+v]}
   for(const k of [...sel])if(!PG[k])sel.delete(k);
   const now=Date.now();
-  $('chips').innerHTML=(PG.miss?`<div class="chiphd">আমার ভুলগুলো</div><button class="gc ${sel.has('miss')?'on':''}" data-g="miss" aria-pressed="${sel.has('miss')}" style="grid-column:span 2"><b>⚠ ভুলের তালিকা</b><small>${bnD(PG.miss.length)}টি শব্দ · সব তালিকা থেকে</small></button>`:'')+Object.values(BOOKS).filter(b=>b.W.length).map(b=>`<div class="chiphd">${b.name}</div>`+
+  const mine=[PG.miss?['miss','⚠ ভুলের তালিকা',PG.miss.length]:null,...Object.entries(LV).map(([v,[t]])=>PG['lvl:'+v]?['lvl:'+v,'🏷️ '+t+' শব্দ',PG['lvl:'+v].length]:null)].filter(Boolean);
+  $('chips').innerHTML=(mine.length?`<div class="chiphd">আমার তালিকা</div>`+mine.map(([k,t,n])=>`<button class="gc ${sel.has(k)?'on':''}" data-g="${k}" aria-pressed="${sel.has(k)}" style="grid-column:span 2"><b>${t}</b><small>${bnD(n)}টি শব্দ · সব তালিকা থেকে</small></button>`).join(''):'')+Object.values(BOOKS).filter(b=>b.W.length).map(b=>`<div class="chiphd">${b.name}</div>`+
     Object.keys(b.groups).map(Number).sort((p,q)=>p-q).map(g=>{const key=b.key+':'+g,s=gStats(key,now),on=sel.has(key);
     return `<button class="gc ${on?'on':''}" data-g="${key}" aria-pressed="${on}"><b>Group ${g}</b><small>${s.d?bnD(s.d)+' রিভিউ · ':''}${bnD(s.n)} নতুন</small></button>`}).join('')).join('');
   document.querySelectorAll('.optrow button').forEach(b=>b.classList.toggle('on',opt[b.dataset.o]===b.dataset.v));
@@ -687,7 +721,7 @@ function face(x,back){
   const f=opt.front==='bn'?`<div class="bnq">${esc(x.bn)}</div>`:`<div class="w">${esc(x.word)}</div><div style="color:var(--gold);font-style:italic">${esc(x.pron)}</div>`;
   if(!back)return f;
   const head=opt.front==='bn'?`<div class="bnq">${esc(x.bn)}</div><hr><div class="w">${esc(x.word)}</div><div style="color:var(--gold);font-style:italic">${esc(x.pron)}</div>`:f+'<hr><div class="bnq" style="font-size:20px">'+esc(x.bn)+'</div>';
-  return pic(x,'sm')+head+`<p class="en" style="margin:4px 0">${esc(x.en)}</p>${synChips(x,true)}<div class="ex">${markEx(x.ex,x.word)}</div>${mn(x)}<small style="color:var(--mute)">${BOOKS[x.b].name} · Group ${x.g}</small>`;
+  return pic(x,'sm')+head+`<p class="en" style="margin:4px 0">${esc(x.en)}</p>${synChips(x,true)}${lvBtns(x).replace('class="lvl"','class="lvl" style="justify-content:center"')}<div class="ex">${markEx(x.ex,x.word)}</div>${mn(x)}<small style="color:var(--mute)">${BOOKS[x.b].name} · Group ${x.g}</small>`;
 }
 function next(){
   const s=sess;s.cur=pick();s.shown=false;counts();
@@ -724,7 +758,7 @@ document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b||$('vPractice').classList.contains('hide'))return;
   if(b.dataset.g){const key=b.dataset.g;sel.has(key)?sel.delete(key):sel.add(key);saveSel();setup()}
   else if(b.dataset.o){opt[b.dataset.o]=b.dataset.v;store.set('ws2-opt',opt);setup()}
-  else if(b.id==='selAll'){Object.keys(PG).filter(key=>key!=='miss').forEach(key=>sel.add(key));saveSel();setup()}
+  else if(b.id==='selAll'){Object.keys(PG).filter(key=>key!=='miss'&&!key.startsWith('lvl:')).forEach(key=>sel.add(key));saveSel();setup()}
   else if(b.id==='selNone'){sel.clear();saveSel();setup()}
   else if(b.id==='selToday'){sel=new Set(Object.values(BOOKS).flatMap(bk=>{const t=dayInfo(bk);return t.finished?[]:gDay(bk,t.todayDay).map(g=>bk.key+':'+g)}));saveSel();setup()}
   else if(b.id==='selDue'){const now=Date.now();sel=new Set(Object.keys(PG).filter(key=>gStats(key,now).d>0));saveSel();setup()}
