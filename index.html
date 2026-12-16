@@ -61,6 +61,27 @@ h1{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:6px 0 8px;font-weight:7
 .card.read{border-left-color:#2e9e6b!important}.card.read .hw .w::after{content:" ✓";color:#2e9e6b;font-size:18px}
 .missb{background:light-dark(#fde6e0,#3a1d17);color:light-dark(#b23a22,#ff9a80);border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700}
 .coach{display:grid;gap:10px}
+.srch{position:relative;margin-top:14px;max-width:640px}
+.srch input{width:100%;min-height:46px;border-radius:12px;border:2px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;padding:8px 14px 8px 40px;font:inherit;font-size:16px}
+.srch input::placeholder{color:rgba(255,255,255,.75)}.srch input:focus{outline:none;border-color:#ff8a6b;background:rgba(255,255,255,.18)}
+.srch::before{content:"🔍";position:absolute;left:13px;top:12px;font-size:16px}
+.qres{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:50;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.35);max-height:min(70vh,520px);overflow:auto}
+.qres:empty{display:none}
+.qres button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;color:inherit;padding:9px 14px;min-height:48px}
+.qres button:hover,.qres button.act{background:light-dark(#eef7f7,#1b2f33)}
+.qres b{font:700 18px/1.2 "Noto Serif",Georgia,serif;color:light-dark(var(--green),#b3e6e3)}.qres .qb{margin-left:8px}
+.qres small{display:block;color:var(--mute);font-size:12px;margin-top:2px}.qres .none{padding:12px 14px;color:var(--mute)}
+.chip.lk{border:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px;outline:1px solid light-dark(#9fd2d5,#2f5e63)}
+.chip.lk:hover{outline-color:var(--gold)}
+.also{font-size:13px;color:var(--mute);margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.also button,.wd .where button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;min-height:30px}
+dialog.wd{border:0;border-radius:16px;padding:0;max-width:min(560px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+dialog.wd::backdrop{background:rgba(0,0,0,.55)}
+.wd .in{padding:18px 20px;max-height:86vh;overflow:auto}
+.wd .x{position:sticky;top:0;float:right;border:0;background:var(--line);color:var(--ink);border-radius:50%;width:36px;height:36px;font-size:18px;z-index:2}
+.wd h4{margin:14px 0 6px;color:light-dark(var(--green),#8fd6d4);font-size:15px}
+.wd .where{display:flex;flex-wrap:wrap;gap:6px}
+.card.hit{box-shadow:0 0 0 3px var(--gold);transition:box-shadow .4s}
 .daypick{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
 .daypick label{font-weight:700;color:light-dark(var(--green),#8fd6d4)}
 .daypick select{flex:1 1 260px;min-width:0;min-height:42px;border:1.5px solid var(--green2);border-radius:10px;background:var(--card);color:var(--ink);padding:6px 10px;font:inherit;font-weight:600}
@@ -170,7 +191,9 @@ button:focus-visible,.row:focus-visible{outline:3px solid var(--gold);outline-of
   <div class="daybar"><span>আজ <b id="dnum">…</b> / <span id="dtot">২১</span></span><span id="ddate"></span></div>
   <div class="prog" id="prog"></div>
   <nav class="nav"><a href="#" id="navStudy" class="on">Word Smart II</a><a href="#wordsmart1" id="navW1">Word Smart I</a><a href="#gregmat" id="navGm">GregMat ভোকাব</a><a href="#hitparade" id="navHp">IBA Hit Parade</a><a href="#allwords" id="navAll">সব শব্দ একসাথে</a><a href="#practice" id="navPractice">ফ্ল্যাশকার্ড প্র্যাকটিস (Anki)</a></nav>
+  <div class="srch" role="search"><input id="q" type="search" autocomplete="off" placeholder="যেকোনো শব্দ বা বাংলা অর্থ খুঁজো… (৪টি তালিকা থেকেই)" aria-label="শব্দ খুঁজো" aria-controls="qres"><div class="qres" id="qres" role="listbox"></div></div>
 </div></header>
+<dialog class="wd" id="wdlg" aria-label="শব্দের বিস্তারিত"><div class="in" id="wdin"></div></dialog>
 
 <main class="wrap">
 <div id="vStudy">
@@ -312,6 +335,67 @@ function markOk(x){const m=MISS[x.k];if(m){m.ok++;store.set('ws2-miss',MISS)}}
 const missActive=()=>Object.entries(MISS).filter(([k,m])=>m.ok<2&&KEY[k]).sort((a,b)=>b[1].n-a[1].n||b[1].t-a[1].t).map(([k])=>KEY[k]);
 const missBadge=x=>{const m=MISS[x.k];return m&&m.ok<2?`<span class="missb" title="পরীক্ষা বা প্র্যাকটিসে ভুল হয়েছে">⚠ ${bnD(m.n)} বার ভুল</span>`:''};
 const readCount=ws=>ws.filter(isRead).length;
+/* ---------- search + cross-links over every list ---------- */
+const IDX=new Map(); // headword (lower case) -> [x, ...] one per list it is in
+const ORDER=['hp','w1','ws','gm','all']; // which copy to show first
+const norm=t=>String(t).toLowerCase().replace(/^to\s+/,'').replace(/[.;:!?]+$/,'').trim();
+function buildIdx(){IDX.clear();for(const k of ORDER){const b=BOOKS[k];if(!b)continue;for(const x of b.W){const w=norm(x.word);if(!IDX.has(w))IDX.set(w,[]);IDX.get(w).push(x)}}}
+const best=w=>(IDX.get(norm(w))||[])[0];
+const where=x=>{const b=BOOKS[x.b];return `${b.name} · Day ${bnD(Math.ceil(x.g/b.per))} · Group ${x.g}`};
+function synChips(x,center){ // Syn/Ant chips; a chip that is itself a headword in any list becomes a link
+  const ch=(t,cls)=>{t=t.trim();const hit=IDX.has(norm(t))&&norm(t)!==norm(x.word);
+    return hit?`<button class="chip lk ${cls}" data-w="${esc(norm(t))}" title="${esc(t)} — অর্থ দেখো">${esc(t)}</button>`:`<span class="chip ${cls}">${esc(t)}</span>`};
+  return `<div class="syn"${center?' style="justify-content:center"':''}><span class="lab">Syn:</span>${x.syn.split(',').filter(t=>t.trim()).map(t=>ch(t,'')).join('')}${x.ant?`<span class="lab">&nbsp;Ant:</span>${x.ant.split(',').map(t=>ch(t,'a')).join('')}`:''}</div>`;
+}
+function alsoIn(x){const list=(IDX.get(norm(x.word))||[]).filter(y=>y!==x);
+  return list.length?`<div class="also">🔗 আরও আছে: ${list.map(y=>`<button data-goto="${esc(y.k)}">${esc(BOOKS[y.b].name)} · G${y.g}</button>`).join('')}</div>`:''}
+function related(w){ // words whose synonym/antonym list mentions w
+  const out=[],seen=new Set();for(const [hw,xs] of IDX){const x=xs[0];if(hw===w)continue;
+    const sy=x.syn.split(',').map(norm),an=(x.ant||'').split(',').map(norm);
+    if(sy.includes(w)&&!seen.has(hw)){seen.add(hw);out.push([x,'syn'])}else if(an.includes(w)&&!seen.has(hw)){seen.add(hw);out.push([x,'ant'])}}
+  return out;}
+function openWord(w){
+  const xs=IDX.get(norm(w));if(!xs)return;const x=xs[0],rel=related(norm(w));
+  $('wdin').innerHTML=`<button class="x" id="wdx" aria-label="বন্ধ করো">✕</button>${pic(x)}
+    <div class="hw"><span class="w">${esc(x.word)}</span><span class="p">${esc(x.pron)}</span>${missBadge(x)}</div>
+    <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}${synChips(x)}<div class="ex">${markEx(x.ex,x.word)}</div>
+    <h4>কোথায় আছে — চাপ দিলে ওই গ্রুপ খুলবে</h4><div class="where">${xs.map(y=>`<button data-goto="${esc(y.k)}">${esc(where(y))}</button>`).join('')}</div>
+    ${rel.length?`<h4>যেসব শব্দের Syn/Ant-এ “${esc(x.word)}” আছে</h4><div class="syn">${rel.slice(0,24).map(([y,t])=>`<button class="chip lk ${t==='ant'?'a':''}" data-w="${esc(norm(y.word))}">${esc(y.word)}${t==='ant'?' (উল্টো)':''}</button>`).join('')}</div>`:''}`;
+  const d=$('wdlg');if(!d.open)d.showModal();$('wdin').scrollTop=0;
+}
+function goTo(k){ // open the list, day and group of word-key k and highlight its card
+  const x=KEY[k];if(!x)return;const d0=$('wdlg');if(d0.open)d0.close();
+  const b=BOOKS[x.b];
+  if(b.hash)location.hash=b.hash;else history.replaceState(null,'',location.pathname+location.search);
+  route();
+  const d=Math.ceil(x.g/b.per);
+  if(!isOpen(d)){unlocked=true;store.set(B.pfx+'-unlock',true);$('unlockAll').checked=true}
+  day=d;gi=Math.max(0,groupsOfDay(d).indexOf(x.g));fi=0;flip=false;mode='all';closeExam();tabs();plan();
+  const c=document.querySelector(`#grid .card[data-k="${CSS.escape(k)}"]`);
+  if(c){c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('hit');setTimeout(()=>c.classList.remove('hit'),2600)}
+}
+function search(q){
+  q=q.trim().toLowerCase();if(!q){$('qres').innerHTML='';return[]}
+  const bn=/[\u0980-\u09FF]/.test(q),res=[];
+  for(const [hw,xs] of IDX){const x=xs[0];let sc=-1;
+    if(bn){if(x.bn.includes(q))sc=x.bn.split(/[;,]/).some(t=>t.trim()===q)?0:2}
+    else if(hw===q)sc=0;else if(hw.startsWith(q))sc=1;else if(q.length>2&&hw.includes(q))sc=2;
+    else if(q.length>2&&x.syn.toLowerCase().split(',').some(t=>t.trim()===q))sc=3;
+    else if(q.length>3&&x.en.toLowerCase().includes(q))sc=4;
+    if(sc>=0)res.push([sc,hw,xs])}
+  res.sort((a,b)=>a[0]-b[0]||a[1].length-b[1].length||a[1].localeCompare(b[1]));
+  const top=res.slice(0,15);
+  $('qres').innerHTML=top.length?top.map(([sc,hw,xs],i)=>`<button role="option" data-w="${esc(hw)}" class="${i===0?'act':''}"><b>${esc(xs[0].word)}</b><span class="qb">${esc(xs[0].bn)}</span><small>${sc===3?'synonym মিলেছে · ':sc===4?'ইংরেজি অর্থে মিলেছে · ':''}${xs.map(y=>esc(BOOKS[y.b].name)+' G'+y.g).join(' · ')}</small></button>`).join('')
+    :`<div class="none">“${esc(q)}” কোনো তালিকায় পাওয়া যায়নি।</div>`;
+  return top;
+}
+$('q').addEventListener('input',e=>search(e.target.value));
+$('q').addEventListener('keydown',e=>{const bs=[...document.querySelectorAll('#qres button')];let i=bs.findIndex(b=>b.classList.contains('act'));
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!bs.length)return;bs[i]?.classList.remove('act');i=(i+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs[i].classList.add('act');bs[i].scrollIntoView({block:'nearest'})}
+  else if(e.key==='Enter'){if(bs[i<0?0:i]){openWord(bs[i<0?0:i].dataset.w)}}
+  else if(e.key==='Escape'){e.target.value='';search('')}});
+document.addEventListener('click',e=>{if(!e.target.closest('.srch'))$('qres').innerHTML=''},true);
+$('wdlg').addEventListener('click',e=>{if(e.target.id==='wdlg'||e.target.id==='wdx')$('wdlg').close()});
 
 const now=new Date();const today0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
 const dayInfo=b=>{const s=new Date(b.start[0],b.start[1],b.start[2]),diff=Math.round((today0-s)/864e5);return{start:s,todayDay:Math.min(Math.max(diff+1,1),b.days),finished:diff+1>b.days}};
@@ -378,9 +462,8 @@ function study(){
   $('grid').innerHTML=ws.map((x,i)=>`<article class="card ${isRead(x)?'read':''}" data-k="${esc(x.k)}">${pic(x)}
     <div class="hw"><span class="n">${bnD(i+1)}</span><span class="w">${esc(x.word)}</span><span class="p">${esc(x.pron)}</span>${missBadge(x)}<button class="rd ${isRead(x)?'on':''}" data-k="${esc(x.k)}" aria-pressed="${isRead(x)}">${isRead(x)?'✓ পড়া হয়েছে':'পড়েছি'}</button></div>
     <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}
-    <div class="syn"><span class="lab">Syn:</span>${x.syn.split(',').map(s=>`<span class="chip">${esc(s.trim())}</span>`).join('')}
-    ${x.ant?`<span class="lab">&nbsp;Ant:</span><span class="chip a">${esc(x.ant)}</span>`:''}</div>
-    <div class="ex">${markEx(x.ex,x.word)}</div></article>`).join('');
+    ${synChips(x)}
+    <div class="ex">${markEx(x.ex,x.word)}</div>${alsoIn(x)}</article>`).join('');
   const st=ST[g];
   $('story').innerHTML=st?`<h3>গল্পে আজকের শব্দগুলো</h3><div class="stt">${esc(st.title)}</div>`+st.story.split(/\n\s*\n/).map(p=>'<p>'+esc(p).replace(/\[\[(.+?)\]\]/g,'<b>$1</b>')+'</p>').join('')+`<div class="moral">Moral: ${esc(st.moral)}</div>`:'';
   fcard();readAllBtn();
@@ -478,6 +561,8 @@ function goDay(d){day=d;gi=0;fi=0;flip=false;closeExam();tabs();plan();window.sc
 
 document.addEventListener('click',ev=>{
   const t=ev.target.closest('button,.row');if(!t)return;
+  if(t.dataset.w){$('qres').innerHTML='';openWord(t.dataset.w);return}
+  if(t.dataset.goto){goTo(t.dataset.goto);return}
   if(t.classList.contains('rd')&&t.dataset.k){const x=KEY[t.dataset.k];setRead(x,!isRead(x));const c=t.closest('.card');
     if(c){c.classList.toggle('read',isRead(x));t.classList.toggle('on',isRead(x));t.setAttribute('aria-pressed',isRead(x));t.textContent=isRead(x)?'✓ পড়া হয়েছে':'পড়েছি'}
     tabsOnly();readAllBtn();plan();coach();daySel();return}
@@ -602,7 +687,7 @@ function face(x,back){
   const f=opt.front==='bn'?`<div class="bnq">${esc(x.bn)}</div>`:`<div class="w">${esc(x.word)}</div><div style="color:var(--gold);font-style:italic">${esc(x.pron)}</div>`;
   if(!back)return f;
   const head=opt.front==='bn'?`<div class="bnq">${esc(x.bn)}</div><hr><div class="w">${esc(x.word)}</div><div style="color:var(--gold);font-style:italic">${esc(x.pron)}</div>`:f+'<hr><div class="bnq" style="font-size:20px">'+esc(x.bn)+'</div>';
-  return pic(x,'sm')+head+`<p class="en" style="margin:4px 0">${esc(x.en)}</p><div class="syn" style="justify-content:center"><span class="lab">Syn:</span>${x.syn.split(',').map(t=>`<span class="chip">${esc(t.trim())}</span>`).join('')}${x.ant?`<span class="lab">&nbsp;Ant:</span><span class="chip a">${esc(x.ant)}</span>`:''}</div><div class="ex">${markEx(x.ex,x.word)}</div>${mn(x)}<small style="color:var(--mute)">${BOOKS[x.b].name} · Group ${x.g}</small>`;
+  return pic(x,'sm')+head+`<p class="en" style="margin:4px 0">${esc(x.en)}</p>${synChips(x,true)}<div class="ex">${markEx(x.ex,x.word)}</div>${mn(x)}<small style="color:var(--mute)">${BOOKS[x.b].name} · Group ${x.g}</small>`;
 }
 function next(){
   const s=sess;s.cur=pick();s.shown=false;counts();
@@ -669,7 +754,7 @@ const loadBook=b=>Promise.all(b.ids.map((id,i)=>embedded(id,b.files[i],i||b.key!
   for(const x of b.W)KEY[x.k]=x;
 });
 Promise.all(Object.values(BOOKS).map(loadBook)).then(()=>{
-  loaded=true;W=B.W;groups=B.groups;ST=B.ST;
+  loaded=true;buildIdx();W=B.W;groups=B.groups;ST=B.ST;
   if(!groupsOfDay(day).length)day=todayDay;
   if(B.W.length){tabs();plan()}else $('grid').innerHTML='<p>এই তালিকার শব্দ এখনো যোগ করা হয়নি।</p>';
   route();
