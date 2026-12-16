@@ -62,7 +62,7 @@ h1{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:6px 0 8px;font-weight:7
 .missb{background:light-dark(#fde6e0,#3a1d17);color:light-dark(#b23a22,#ff9a80);border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700}
 .coach{display:grid;gap:10px}
 .lvl{display:flex;gap:6px;align-items:center;margin:8px 0 2px;flex-wrap:wrap}
-.lvl .lab{margin-right:2px}
+.lvl{background:light-dark(#f4f8f8,#18292c);border-radius:10px;padding:6px 8px}.lvl .lab{margin-right:2px;font-weight:600}
 .lvl button{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600;min-height:32px}
 .lvl button[data-lv=e].on{background:#2e9e6b;border-color:#2e9e6b;color:#fff}
 .lvl button[data-lv=m].on{background:#d99a1e;border-color:#d99a1e;color:#fff}
@@ -227,6 +227,7 @@ button:focus-visible,.row:focus-visible{outline:3px solid var(--gold);outline-of
     <div class="grid" id="grid"></div>
     <div class="flash hide" id="flash">
       <button class="fcard" id="fcard"></button>
+      <div id="flv"></div>
       <div class="fnav"><button class="ghost" id="fprev">← আগের</button><span id="fpos"></span><button class="ghost" id="fnext">পরের →</button></div>
       <p class="note">কার্ডে চাপ দিলে অর্থ দেখা যাবে। কিবোর্ডের ← → দিয়েও চালানো যায়।</p>
     </div>
@@ -378,7 +379,7 @@ function openWord(w){
   const xs=IDX.get(norm(w));if(!xs)return;const x=xs[0],rel=related(norm(w));
   $('wdin').innerHTML=`<button class="x" id="wdx" aria-label="বন্ধ করো">✕</button>${pic(x)}
     <div class="hw"><span class="w">${esc(x.word)}</span><span class="p">${esc(x.pron)}</span>${missBadge(x)}</div>
-    <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}${synChips(x)}<div class="ex">${markEx(x.ex,x.word)}</div>${lvBtns(x)}
+    <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${lvBtns(x)}${mn(x)}${synChips(x)}<div class="ex">${markEx(x.ex,x.word)}</div>
     <h4>কোথায় আছে — চাপ দিলে ওই গ্রুপ খুলবে</h4><div class="where">${xs.map(y=>`<button data-goto="${esc(y.k)}">${esc(where(y))}</button>`).join('')}</div>
     ${rel.length?`<h4>যেসব শব্দের Syn/Ant-এ “${esc(x.word)}” আছে</h4><div class="syn">${rel.slice(0,24).map(([y,t])=>`<button class="chip lk ${t==='ant'?'a':''}" data-w="${esc(norm(y.word))}">${esc(y.word)}${t==='ant'?' (উল্টো)':''}</button>`).join('')}</div>`:''}`;
   const d=$('wdlg');if(!d.open)d.showModal();$('wdin').scrollTop=0;
@@ -484,9 +485,9 @@ function study(){
   const show=x=>lvF==='all'||(lvF==='none'?!lvOf(x):lvOf(x)===lvF);
   $('grid').innerHTML=ws.map((x,i)=>!show(x)?'':`<article class="card ${isRead(x)?'read':''} ${lvOf(x)?'lv-'+lvOf(x):''}" data-k="${esc(x.k)}">${pic(x)}
     <div class="hw"><span class="n">${bnD(i+1)}</span><span class="w">${esc(x.word)}</span><span class="p">${esc(x.pron)}</span>${missBadge(x)}<button class="rd ${isRead(x)?'on':''}" data-k="${esc(x.k)}" aria-pressed="${isRead(x)}">${isRead(x)?'✓ পড়া হয়েছে':'পড়েছি'}</button></div>
-    <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}
+    <p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${lvBtns(x)}${mn(x)}
     ${synChips(x)}
-    <div class="ex">${markEx(x.ex,x.word)}</div>${lvBtns(x)}${alsoIn(x)}</article>`).join('')||'<p class="note">এই ফিল্টারে কোনো শব্দ নেই।</p>';
+    <div class="ex">${markEx(x.ex,x.word)}</div>${alsoIn(x)}</article>`).join('')||'<p class="note">এই ফিল্টারে কোনো শব্দ নেই।</p>';
   const st=ST[g];
   $('story').innerHTML=st?`<h3>গল্পে আজকের শব্দগুলো</h3><div class="stt">${esc(st.title)}</div>`+st.story.split(/\n\s*\n/).map(p=>'<p>'+esc(p).replace(/\[\[(.+?)\]\]/g,'<b>$1</b>')+'</p>').join('')+`<div class="moral">Moral: ${esc(st.moral)}</div>`:'';
   fcard();readAllBtn();
@@ -498,6 +499,7 @@ function fcard(){
   $('fcard').innerHTML=flip?`<div>${pic(x,'sm',false)}<div class="w" style="font-size:24px">${esc(x.word)}</div><p class="en">${esc(x.en)}</p><p class="bn">${esc(x.bn)}</p>${mn(x)}<p class="syn" style="justify-content:center"><span class="lab">Syn:</span> ${esc(x.syn)}${x.ant?' &nbsp;·&nbsp; <span class="lab">Ant:</span> '+esc(x.ant):''}</p><p class="ex">${markEx(x.ex,x.word)}</p>${missBadge(x)}</div>`
     :`<div><div class="w">${esc(x.word)}</div><p class="p" style="color:var(--gold)">${esc(x.pron)}</p><p class="note">অর্থ দেখতে চাপ দাও</p></div>`;
   $('fpos').textContent=bnD(fi+1)+' / '+bnD(ws.length);
+  $('flv').innerHTML=lvBtns(x).replace('class="lvl"','class="lvl" style="justify-content:center"');
 }
 
 /* ---------- exam ---------- */
