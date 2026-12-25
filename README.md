@@ -45,8 +45,17 @@ Every list has a day picker at the top (any day can be opened), a "read" button 
 - [MBA] questions from past exams have no options: you write the correct sentence, compare it with the book's answer, and mark yourself right or wrong.
 - Progress is saved under `ws2-scg` and `ws2-scg-err`; pictures are in `images/scg/`.
 
+## Manhattan Sentence Correction (`#manhattan`)
+The 149 chapter Problem Set questions from Manhattan Prep's *Sentence Correction* (GMAT Strategy Guide 8), in 14 sets (one per chapter or section). Days 1–8 cover the sets; the rest of the plan is review.
+- Each question shows the book's instructions, the sentence with its underlines and circled words, the book's Solution and the PDF page numbers.
+- How each type is answered:
+  - Chapter 2, questions 1–6: choose (A)–(D); checked automatically.
+  - Idiom versions: mark each RIGHT or WRONG; checked automatically.
+  - All other questions: write your answer, then mark yourself against the Solution.
+- Progress is saved under `ws2-mh` and `ws2-mh-err`. The circled-word pictures are in `images/mh/`.
+
 ## Rules notebook ("আমার ভুলের রুলস")
-Collects the grammar rule ("Knowledge tested", with Cliffs pages) of every question you got wrong in either book, most-missed rule first.
+Collects the grammar rule of every question you got wrong in any of the three books, most-missed rule first. For Battle of Errors and the Sentence Correction Game the rule is the "Knowledge tested" line with its Cliffs pages; for Manhattan it is the chapter or section topic.
 - 📌 adds any question's rule by hand.
 - Each rule has a box for your own note.
 - Saved under `ws2-rnote` and `ws2-pin`.
