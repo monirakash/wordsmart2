@@ -39,6 +39,18 @@ Every list has a day picker at the top (any day can be opened), a "read" button 
 - Progress is saved in the browser (localStorage keys `ws2-boe` and `ws2-err`).
 - Rule pictures from the explanations are in `images/boe/`.
 
+## Sentence Correction Game (`#scgame`)
+400 sentence-correction questions from *The Sentence Correction Game*, in 40 Games of 10, on the same 13-day plan.
+- Part of each sentence is underlined; options (A)–(E) are five ways to write it, and (A) repeats the original.
+- [MBA] questions from past exams have no options: you write the correct sentence, compare it with the book's answer, and mark yourself right or wrong.
+- Progress is saved under `ws2-scg` and `ws2-scg-err`; pictures are in `images/scg/`.
+
+## Rules notebook ("আমার ভুলের রুলস")
+Collects the grammar rule ("Knowledge tested", with Cliffs pages) of every question you got wrong in either book, most-missed rule first.
+- 📌 adds any question's rule by hand.
+- Each rule has a box for your own note.
+- Saved under `ws2-rnote` and `ws2-pin`.
+
 ## Settings
 At the top of the script in `index.html`, each list in `BOOKS` has:
 - `start`: course start date (the month is 0-based, so `[2026,11,4]` means 4 Dec 2026)
