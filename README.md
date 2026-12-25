@@ -31,6 +31,14 @@ Every list has a day picker at the top (any day can be opened), a "read" button 
 | `index.html` | The whole website: HTML, CSS, JS, and the words, stories, memory tricks and picture list embedded as JSON |
 | `images/` | Word photos (480×320 WebP) from [Pixabay](https://pixabay.com), free under the Pixabay Content License; abstract words show an emoji instead |
 
+## Battle of Errors (`#battle`)
+400 error-detection questions from *The Battle of Errors* in 40 Battles of 10: four Battles a day from 26 Dec 2026 to 4 Jan 2027, then three days (5–7 Jan) for reviewing mistakes before the 8 Jan exam.
+- Options (A)–(D) are underlined in the sentence; (E) is No Error.
+- After you submit, each question shows the right answer, the book's explanation for every option and its PDF page numbers.
+- Wrong or skipped questions go into "আমার ভুলগুলো". A question leaves that list after you answer it right twice in a row.
+- Progress is saved in the browser (localStorage keys `ws2-boe` and `ws2-err`).
+- Rule pictures from the explanations are in `images/boe/`.
+
 ## Settings
 At the top of the script in `index.html`, each list in `BOOKS` has:
 - `start`: course start date (the month is 0-based, so `[2026,11,4]` means 4 Dec 2026)
